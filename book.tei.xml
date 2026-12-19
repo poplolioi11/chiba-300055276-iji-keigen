@@ -1,0 +1,689 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《醫事啓源》部分轉錄（今邨亮，元治元年，千葉大學附屬圖書館亥鼻分館，國書 300055276） / Iji keigen — Chinese and Western Medicine in Late Edo Japan (1864), Partial Transcription</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25426923</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「医事啓源」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055276">80286</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>【省錄】表示整欄有意省略，不計入疑字。〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字或訓點，｜分隔並行小字，從右讀起。逐欄本保留旁訓，閱讀本略訓點，雙行小註合讀，原有疑讀照留。○、●、。及頓點保留原書句讀，點形及辨讀可能有別。均照原書，不另加現代句讀。 ab represents a contents entry or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>醫事啓源</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/2"/>
+<ab xml:id="c003R01" type="label" n="R01">今村了菴著</ab>
+<ab xml:id="c003R02" type="label" n="R02">醫事啓源</ab>
+<ab xml:id="c003R03" type="label" n="R03">敬業館藏</ab>
+<ab xml:id="c003L01" type="column" n="L01">醫事啓源叙</ab>
+<ab xml:id="c003L02" type="column" n="L02">蠶之吐絲。王睢之醃魚。微物之智。亦有過</ab>
+<ab xml:id="c003L03" type="column" n="L03">人者。洋夷之性。專一而纖巧。故其所謂窮</ab>
+<ab xml:id="c003L04" type="column" n="L04">理之説。及百般器械之制。奧妙精緻。殆奪</ab>
+<ab xml:id="c003L05" type="column" n="L05">化工。至醫治之術亦然。然而學洋醫者。不</ab>
+<ab xml:id="c003L06" type="column" n="L06">知其本之皆出於漢土。往〻井蛙自夸。以</ab>
+<ab xml:id="c003L07" type="column" n="L07">為他所弗有也。不廣於遼豕之見乎。特漢</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">人才麤大。能創之而不能精焉。為可憾耳。</ab>
+<ab xml:id="c004R02" type="column" n="R02">了菴今邨君。邃於醫者也。於古今方書。無</ab>
+<ab xml:id="c004R03" type="column" n="R03">所不讀。邇者抄錄洋醫諸術出漢籍者若</ab>
+<ab xml:id="c004R04" type="column" n="R04">干條。論其梗槩。以示其徒。名曰醫事啓源。</ab>
+<ab xml:id="c004R05" type="column" n="R05">蓋欲俾學者知其所本。精之而又精。以箝<hi rend="small"><unclear>ケン</unclear>｜<unclear>ツグム</unclear></hi></ab>
+<ab xml:id="c004R06" type="column" n="R06">洋醫之口。解時俗之惑也。其志可謂切矣。</ab>
+<ab xml:id="c004R07" type="column" n="R07">夫我邦之於漢土。壤地連接。風氣相通。政</ab>
+<ab xml:id="c004L01" type="column" n="L01">體習俗。以至飲食嗜好。皆小異而大同。則</ab>
+<ab xml:id="c004L02" type="column" n="L02">漢方之宜邦人亦可推矣。況慣熟二千年</ab>
+<ab xml:id="c004L03" type="column" n="L03">之久者乎。雖然今之學漢方者。大率皆拘</ab>
+<ab xml:id="c004L04" type="column" n="L04">牽常格。不能有所發明。所謂依樣畫胡蘆。</ab>
+<ab xml:id="c004L05" type="column" n="L05">彼術之出於己者。且不省知。俾紅髮異類</ab>
+<ab xml:id="c004L06" type="column" n="L06">成豎子名。此則獨何歟。讀是書者。可以惺</ab>
+<ab xml:id="c004L07" type="column" n="L07">然而窹矣。</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">文久二年壬戌春正月</ab>
+<ab xml:id="c005R02" type="column" n="R02">嚴邑若山拯叙</ab>
+<ab xml:id="c005R03" type="column" n="R03">髙橋豐珪書</ab>
+<ab xml:id="c005L01" type="column" n="L01">醫事啓源</ab>
+<ab xml:id="c005L02" type="column" n="L02">解剖　頓劑</ab>
+<ab xml:id="c005L03" type="column" n="L03">熨法　灌水</ab>
+<ab xml:id="c005L04" type="column" n="L04">脚湯　酒劑</ab>
+<ab xml:id="c005L05" type="column" n="L05">製錬　蒙汗</ab>
+<ab xml:id="c005L06" type="column" n="L06">起泡　喞筒</ab>
+<ab xml:id="c005L07" type="column" n="L07">導尿　塗藥</ab>
+<ab xml:id="c005L08" type="column" n="L08">芥子膏　嚏藥</ab>
+<ab xml:id="c005L09" type="column" n="L09">齅烟　<unclear>箾</unclear>鍼</ab>
+<ab xml:id="c005L10" type="column" n="L10">角法　蜞鍼</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">刺絡　引痘</ab>
+<ab xml:id="c006L01" type="column" n="L01">醫事啓源</ab>
+<ab xml:id="c006L02" type="column" n="L02">上毛　今邨亮祇卿　著</ab>
+<ab xml:id="c006L03" type="column" n="L03">漢土醫術。精覈詳密。超<hi rend="small">㆓</hi>絶諸蕃<hi rend="small">㆒</hi>。至<hi rend="small">㆓</hi>于外治<hi rend="small">㆒</hi>。則蕃亦不<hi rend="small">㆑</hi>無<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>取</ab>
+<ab xml:id="c006L04" type="column" n="L04">但其所<hi rend="small">㆑</hi>用之方。漢既皆有。從來漢醫。或用焉。或否焉。從<hi rend="small">㆓</hi>人人</ab>
+<ab xml:id="c006L05" type="column" n="L05">所<hi rend="small">㆑</hi>見<hi rend="small">㆒</hi>。而至<hi rend="small">㆓</hi>其法制<hi rend="small">㆒</hi>。載籍歴然。悉可<hi rend="small">㆓</hi>檢按<hi rend="small">㆒</hi>。彼徒未<hi rend="small">㆔</hi>曾覩<hi rend="small">㆓</hi>漢籍<hi rend="small">㆒</hi>。自</ab>
+<ab xml:id="c006L06" type="column" n="L06">誇<hi rend="small">㆓</hi>開創<hi rend="small">㆒</hi>。固無<hi rend="small">㆑</hi>足<hi rend="small">㆑</hi>咎。乃漢醫不學者。從而和<hi rend="small">㆑</hi>之。遂使<hi rend="small">五</hi>世人言<hi rend="small">㆕</hi>。蕃</ab>
+<ab xml:id="c006L07" type="column" n="L07">醫精細窮<hi rend="small">㆑</hi>理。新奇取<hi rend="small">㆑</hi>功。非<hi rend="small">㆔</hi>漢醫所<hi rend="small">㆓</hi>企及<hi rend="small">㆒</hi>也。可<hi rend="small">㆓</hi>甚笑<hi rend="small">㆒</hi>矣。抑内景</ab>
+<ab xml:id="c006L08" type="column" n="L08">之説。出<hi rend="small">㆓</hi>于素靈<hi rend="small">㆒</hi>。導尿之術。肇<hi rend="small">㆓</hi>于千金<hi rend="small">㆒</hi>。斑蝥起<hi rend="small">㆑</hi>泡。螞蝗咂<hi rend="small">㆑</hi>血等。</ab>
+<ab xml:id="c006L09" type="column" n="L09">晉唐方書。屢稱<hi rend="small">㆓</hi>其功<hi rend="small">㆒</hi>。今舉<hi rend="small">㆓</hi>數條<hi rend="small">㆒</hi>。以授<hi rend="small">㆓</hi>生徒<hi rend="small">㆒</hi>。顧徴引率略。罣<hi rend="small">㆑</hi>一</ab>
+<ab xml:id="c006L10" type="column" n="L10">漏<hi rend="small">㆑</hi>百。廣博雅之士。觸<hi rend="small">㆑</hi>類纂集。非<hi rend="small">㆓</hi>固與<hi rend="small">㆑</hi>彼抗<hi rend="small">㆒</hi>。特示<hi rend="small">㆓</hi>漢無<hi rend="small">㆒</hi><hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>備耳。</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">是書脱<hi rend="small">㆑</hi>藁。會聞拷窓喜多村先生。既有<hi rend="small">㆑</hi>著辨<hi rend="small">㆑</hi>之。恨予未<hi rend="small">㆑</hi>及<hi rend="small">㆑</hi>覽。</ab>
+<ab xml:id="c007R02" type="column" n="R02">知<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>免<hi rend="small">㆓</hi>遼豕之譏<hi rend="small">㆒</hi>焉。</ab>
+<ab xml:id="c007R03" type="column" n="R03">解剖</ab>
+<ab xml:id="c007R04" type="column" n="R04">靈樞經水篇曰。夫八尺之士。皮肉在<hi rend="small">㆑</hi>此。外可<hi rend="small">㆓</hi>度量切循而得<hi rend="small">㆒</hi><hi rend="small">㆑</hi>之。</ab>
+<ab xml:id="c007R05" type="column" n="R05">其死可<hi rend="small">㆓</hi>解剖而視<hi rend="small">㆒</hi><hi rend="small">㆑</hi>之。其藏之堅脆。府之大小。穀之多少。脈之長</ab>
+<ab xml:id="c007R06" type="column" n="R06">短。血之清濁。氣之多少。十二經之多血少氣。與<hi rend="small">㆓</hi>少血多氣<hi rend="small">㆒</hi>。與<hi rend="small">㆓</hi>其</ab>
+<ab xml:id="c007R07" type="column" n="R07">皆多血氣<hi rend="small">㆒</hi>。與<hi rend="small">㆓</hi>其皆少血氣<hi rend="small">㆒</hi>。皆有<hi rend="small">㆓</hi>大數<hi rend="small">㆒</hi>。解剖之言。始見<hi rend="small">㆓</hi>於此<hi rend="small">㆒</hi>。漢書</ab>
+<ab xml:id="c007R08" type="column" n="R08">王莽傳。莽誅<hi rend="small">㆓</hi>翟義之黨<hi rend="small">㆒</hi>。使<hi rend="small">㆘</hi>太醫尚方與<hi rend="small">㆓</hi>巧屠<hi rend="small">㆒</hi>。共刳<hi rend="small">㆗</hi>剝之<hi rend="small">㆖</hi>。量度<hi rend="small">㆓</hi>五</ab>
+<ab xml:id="c007R09" type="column" n="R09">藏<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>竹莛導<hi rend="small">㆓</hi>其脈<hi rend="small">㆒</hi>。知<hi rend="small">㆑</hi>所<hi rend="small">㆓</hi>終始<hi rend="small">㆒</hi>。云可<hi rend="small">㆓</hi>以治<hi rend="small">㆒</hi><hi rend="small">㆑</hi>病。文獻通考。載<hi rend="small">㆓</hi>五藏存</ab>
+<ab xml:id="c007R10" type="column" n="R10">眞圖<hi rend="small">㆒</hi>。趙與崔賔退錄云。廣西戮<hi rend="small">㆓</hi>歐希範<hi rend="small">㆒</hi>及<hi rend="small">㆓</hi>其黨<hi rend="small">㆒</hi>。凡二日剖<hi rend="small">㆓</hi>五十</ab>
+<ab xml:id="c007L01" type="column" n="L01">有六腹<hi rend="small">㆒</hi>。宜州推官靈簡皆詳視<hi rend="small">㆑</hi>之。為<hi rend="small">㆑</hi>圖以傳<hi rend="small">㆓</hi>于世<hi rend="small">㆒</hi>。晁公武郡齋</ab>
+<ab xml:id="c007L02" type="column" n="L02">讀書志。載<hi rend="small">㆓</hi>存眞圖一卷<hi rend="small">㆒</hi>。崇寧間。泗州刑<hi rend="small">㆓</hi>賊於市<hi rend="small">㆒</hi>。郡守李夷行遣<hi rend="small">㆓</hi></ab>
+<ab xml:id="c007L03" type="column" n="L03">醫並畫工<hi rend="small">㆒</hi>往視。决<hi rend="small">㆑</hi>膜。摘<hi rend="small">㆓</hi>膏盲<hi rend="small">㆒</hi>。曲折圖<hi rend="small">㆑</hi>之。盡得<hi rend="small">㆓</hi>纎悉<hi rend="small">㆒</hi>。介校以<hi rend="small">㆓</hi>古書<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c007L04" type="column" n="L04">無<hi rend="small">㆓</hi>少異者<hi rend="small">㆒</hi>。張果醫説云。無為軍張濟善用<hi rend="small">㆑</hi>鍼得<hi rend="small">㆓</hi>訣於異人<hi rend="small">㆒</hi>能親</ab>
+<ab xml:id="c007L05" type="column" n="L05">解<hi rend="small">㆑</hi>人而視<hi rend="small">㆓</hi>其經絡<hi rend="small">㆒</hi>則無<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>精。因<hi rend="small">㆓</hi>歳饑疫人相食<hi rend="small">㆒</hi>。凡視<hi rend="small">㆓</hi>一百七十</ab>
+<ab xml:id="c007L06" type="column" n="L06">人<hi rend="small">㆒</hi>。以行<hi rend="small">㆑</hi>鍼。無<hi rend="small">㆑</hi>不<hi rend="small">㆓</hi>立驗<hi rend="small">㆒</hi>。赤水玄珠。載<hi rend="small">㆓</hi>何一陽説<hi rend="small">㆒</hi>云。余先年精力時。</ab>
+<ab xml:id="c007L07" type="column" n="L07">以<hi rend="small">㆑</hi>醫從<hi rend="small">㆑</hi>師征<hi rend="small">㆑</hi>南。歴<hi rend="small">㆓</hi>剖賊腹<hi rend="small">㆒</hi>。考<hi rend="small">㆓</hi>驗藏府<hi rend="small">㆒</hi>。心大長<hi rend="small">㆓</hi>于豕心<hi rend="small">㆒</hi>。而頂平不</ab>
+<ab xml:id="c007L08" type="column" n="L08"><hi rend="small">㆑</hi>尖。大小腸與<hi rend="small">㆑</hi>豕無<hi rend="small">㆑</hi>異。惟小腸上多<hi rend="small">㆓</hi>紅花紋<hi rend="small">㆒</hi>。膀胱是真脬之室。餘</ab>
+<ab xml:id="c007L09" type="column" n="L09">皆如<hi rend="small">㆓</hi>難經所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>云。無<hi rend="small">㆘</hi>所<hi rend="small">㆑</hi>謂脂膜如<hi rend="small">㆓</hi>手掌大<hi rend="small">㆒</hi>者<hi rend="small">㆖</hi>。漢土辨<hi rend="small">㆓</hi>藏府經絡<hi rend="small">㆒</hi>。取<hi rend="small">㆓</hi></ab>
+<ab xml:id="c007L10" type="column" n="L10">之實驗<hi rend="small">㆒</hi>如<hi rend="small">㆑</hi>此。本邦平安山脇氏請<hi rend="small">㆑</hi>官。始有<hi rend="small">㆓</hi>觀藏之舉<hi rend="small">㆒</hi>。著<hi rend="small">㆓</hi>藏志<hi rend="small">㆒</hi></ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">嗣後三谷氏橘氏杉田氏。解視皆有<hi rend="small">㆓</hi>圖説<hi rend="small">㆒</hi>。宜<hi rend="small">㆘</hi>就<hi rend="small">㆓</hi>其本書<hi rend="small">㆒</hi>見<hi rend="small">㆗</hi>其詳<hi rend="small">㆖</hi>。</ab>
+<ab xml:id="c008R02" type="column" n="R02">附</ab>
+<ab xml:id="c008R03" type="column" n="R03">按。古昔有<hi rend="small">㆓</hi>醫經之學<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>經方之學<hi rend="small">㆒</hi>。醫經論<hi rend="small">㆓</hi>藏府經絡<hi rend="small">㆒</hi>。人所<hi rend="small">㆓</hi></ab>
+<ab xml:id="c008R04" type="column" n="R04">以成<hi rend="small">㆓</hi>形體<hi rend="small">㆒</hi>。如<hi rend="small">㆓</hi>素問靈樞<hi rend="small">㆒</hi>是也。經方者。辨<hi rend="small">㆓</hi>吐下温凉<hi rend="small">㆒</hi>主在<hi rend="small">㆓</hi>施</ab>
+<ab xml:id="c008R05" type="column" n="R05">治<hi rend="small">㆒</hi>。如<hi rend="small">㆓</hi>傷寒金匱<hi rend="small">㆒</hi>是也。主在<hi rend="small">㆓</hi>施治<hi rend="small">㆒</hi>者。隨<hi rend="small">㆑</hi>證立<hi rend="small">㆑</hi>論。故其於<hi rend="small">㆓</hi>藏府<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c008R06" type="column" n="R06">則曰<hi rend="small">㆑</hi>心。曰<hi rend="small">㆑</hi>胃。曰<hi rend="small">㆓</hi>膀胱<hi rend="small">㆒</hi>曰<hi rend="small">㆓</hi>血室<hi rend="small">㆒</hi>耳。非<hi rend="small">㆓</hi>故省略<hi rend="small">㆒</hi>。言有<hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>主也。然</ab>
+<ab xml:id="c008R07" type="column" n="R07">從<hi rend="small">㆓</hi>事經方<hi rend="small">㆒</hi>者。不<hi rend="small">㆑</hi>精<hi rend="small">㆓</hi>醫經<hi rend="small">㆒</hi>。從<hi rend="small">㆓</hi>事醫經<hi rend="small">㆒</hi>者。多疏<hi rend="small">㆓</hi>經方<hi rend="small">㆒</hi>。自<hi rend="small">㆑</hi>昔而然。</ab>
+<ab xml:id="c008R08" type="column" n="R08">要<hi rend="small">㆑</hi>之。醫經則論<hi rend="small">㆑</hi>常。經方則説<hi rend="small">㆑</hi>變。是所<hi rend="small">㆓</hi>以岐而為<hi rend="small">㆒</hi><hi rend="small">㆑</hi>二也。惟夫</ab>
+<ab xml:id="c008R09" type="column" n="R09">上古神聖。闡<hi rend="small">㆓</hi>造化之秘<hi rend="small">㆒</hi>。究<hi rend="small">㆓</hi>人身之理<hi rend="small">㆒</hi>。辨<hi rend="small">㆓</hi>藏府經絡所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>在。審<hi rend="small">㆓</hi></ab>
+<ab xml:id="c008R10" type="column" n="R10">其官能機關<hi rend="small">㆒</hi>。以為<hi rend="small">㆓</hi>養<hi rend="small">㆑</hi>生治<hi rend="small">㆑</hi>病之標準<hi rend="small">㆒</hi>。其玄妙至精。非<hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>測</ab>
+<ab xml:id="c008L01" type="column" n="L01">焉。余往年解<hi rend="small">㆓</hi>刑屍<hi rend="small">㆒</hi>。檢<hi rend="small">㆓</hi>視内景<hi rend="small">㆒</hi>。與<hi rend="small">㆓</hi>古書所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>説。如<hi rend="small">㆑</hi>合<hi rend="small">㆓</hi>符節<hi rend="small">㆒</hi>。當時</ab>
+<ab xml:id="c008L02" type="column" n="L02">有<hi rend="small">㆑</hi>所<hi rend="small">㆓</hi>私記<hi rend="small">㆒</hi>。贅<hi rend="small">㆓</hi>附於此<hi rend="small">㆒</hi>。以為<hi rend="small">㆓</hi>蒙學之一助<hi rend="small">㆒</hi>。肺者。位<hi rend="small">㆓</hi>諸藏之上<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c008L03" type="column" n="L03">充<hi rend="small">㆓</hi>胸肋之中<hi rend="small">㆒</hi>。上連<hi rend="small">㆓</hi>喉嚨<hi rend="small">㆒</hi>。下蓋<hi rend="small">㆑</hi>心。分<hi rend="small">㆓</hi>左右<hi rend="small">㆒</hi>。為<hi rend="small">㆓</hi>二大葉<hi rend="small">㆒</hi>。其色青</ab>
+<ab xml:id="c008L04" type="column" n="L04">縹帶<hi rend="small">㆓</hi>微紅<hi rend="small">㆒</hi>。其官主<hi rend="small">㆓</hi>呼吸<hi rend="small">㆒</hi>。以<hi rend="small">㆑</hi>管吹<hi rend="small">㆓</hi>氣道<hi rend="small">㆒</hi>。則兩肺皆怒張。鮮澤</ab>
+<ab xml:id="c008L05" type="column" n="L05">似<hi rend="small">㆓</hi>蟬翼<hi rend="small">㆒</hi>。九鍼篇曰。肺者。五藏六府之蓋也。病能篇曰。肺者。</ab>
+<ab xml:id="c008L06" type="column" n="L06">為<hi rend="small">㆓</hi>心之蓋<hi rend="small">㆒</hi>。心者。在<hi rend="small">㆓</hi>胸堂之上。兩乳之間<hi rend="small">㆒</hi>。麗<hi rend="small">㆓</hi>肺葉之中<hi rend="small">㆒</hi>。其色</ab>
+<ab xml:id="c008L07" type="column" n="L07">鮮赤。形如<hi rend="small">㆓</hi>菡萏之倒掛<hi rend="small">㆒</hi>。上圓下尖。左右有<hi rend="small">㆓</hi>二室<hi rend="small">㆒</hi>。其一名<hi rend="small">㆓</hi>經</ab>
+<ab xml:id="c008L08" type="column" n="L08">脈<hi rend="small">㆒</hi>。自<hi rend="small">㆓</hi>心之左<hi rend="small">㆒</hi>而出。蓋送<hi rend="small">㆑</hi>血之官。其一名<hi rend="small">㆓</hi>絡脈<hi rend="small">㆒</hi>。納<hi rend="small">㆓</hi>血於心之</ab>
+<ab xml:id="c008L09" type="column" n="L09">右<hi rend="small">㆒</hi>。蓋收<hi rend="small">㆑</hi>血之官。一往一復。流<hi rend="small">㆓</hi>動周身<hi rend="small">㆒</hi>。機發幹旋。莫<hi rend="small">㆑</hi>有<hi rend="small">㆓</hi>間斷<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c008L10" type="column" n="L10">是為<hi rend="small">㆓</hi>至貴之地<hi rend="small">㆒</hi>。九鍼篇曰。心主<hi rend="small">㆑</hi>脈。津液別論曰。五藏六府。</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">心為<hi rend="small">㆓</hi>之主<hi rend="small">㆒</hi>。邪客篇曰。心者。五藏六府之大主也。精神之所</ab>
+<ab xml:id="c009R02" type="column" n="R02"><hi rend="small">㆑</hi>舍也。其藏堅固。邪不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>容。容<hi rend="small">㆑</hi>之則心傷。心傷則神去。神去</ab>
+<ab xml:id="c009R03" type="column" n="R03">則死。心尾動而應<hi rend="small">㆓</hi>乳下<hi rend="small">㆒</hi>。虚里是也。平人氣象論曰。左乳之</ab>
+<ab xml:id="c009R04" type="column" n="R04">下。其動應<hi rend="small">㆑</hi>手。宗氣泄也。脾者。其色紫赤。其形如<hi rend="small">㆓</hi>牛舌<hi rend="small">㆒</hi>。其質</ab>
+<ab xml:id="c009R05" type="column" n="R05">如<hi rend="small">㆑</hi>肉。位<hi rend="small">㆓</hi>左脇下<hi rend="small">㆒</hi>。在<hi rend="small">㆓</hi>胃背側<hi rend="small">㆒</hi>其官造<hi rend="small">㆓</hi>膽汁<hi rend="small">㆒</hi>。出<hi rend="small">㆓</hi>津液<hi rend="small">㆒</hi>。消<hi rend="small">㆓</hi>磨飲食<hi rend="small">㆒</hi></ab>
+<ab xml:id="c009R06" type="column" n="R06">化<hi rend="small">㆓</hi>熟水穀<hi rend="small">㆒</hi>。太陰陽明篇曰。脾與<hi rend="small">㆑</hi>胃。以<hi rend="small">㆑</hi>膜相連。厥論曰。脾主<hi rend="small">㆓</hi></ab>
+<ab xml:id="c009R07" type="column" n="R07">為<hi rend="small">㆑</hi>胃行<hi rend="small">㆓</hi>其津液<hi rend="small">㆒</hi>。肝者。其色赤褐。在<hi rend="small">㆓</hi>腹右季脇之下<hi rend="small">㆒</hi>。擁<hi rend="small">㆓</hi>護絡</ab>
+<ab xml:id="c009R08" type="column" n="R08">脈<hi rend="small">㆒</hi>。抱<hi rend="small">㆓</hi>持膽囊<hi rend="small">㆒</hi>。傍<hi rend="small">㆓</hi>胃側<hi rend="small">㆒</hi>。嚮<hi rend="small">㆓</hi>心下<hi rend="small">㆒</hi>。其形大。其氣腥臭。其質尤重。</ab>
+<ab xml:id="c009R09" type="column" n="R09">其官納<hi rend="small">㆓</hi>血於心<hi rend="small">㆒</hi>。又製<hi rend="small">㆓</hi>膽汁<hi rend="small">㆒</hi>。調經論曰。肝藏<hi rend="small">㆑</hi>血。金匱眞言論</ab>
+<ab xml:id="c009R10" type="column" n="R10">曰。肝其味酸。痿論曰。肝主<hi rend="small">㆓</hi>身之筋膜<hi rend="small">㆒</hi>。膽者。其色青白。楕而</ab>
+<ab xml:id="c009L01" type="column" n="L01">如<hi rend="small">㆑</hi>卵。在<hi rend="small">㆓</hi>肝内<hi rend="small">㆒</hi>。其官盛<hi rend="small">㆓</hi>苦汁<hi rend="small">㆒</hi>。化<hi rend="small">㆓</hi>水穀<hi rend="small">㆒</hi>。四時氣篇曰。膽液泄則</ab>
+<ab xml:id="c009L02" type="column" n="L02">口苦。天年篇曰。五十歳肝葉始薄。膽汁始滅。胃者。其色薄</ab>
+<ab xml:id="c009L03" type="column" n="L03">黄。在<hi rend="small">㆓</hi>膈膜之下<hi rend="small">㆒</hi>。肝脾之間<hi rend="small">㆒</hi>。位<hi rend="small">㆓</hi>腹之中央<hi rend="small">㆒</hi>。其形圓而長<hi rend="small">㆓</hi>于左</ab>
+<ab xml:id="c009L04" type="column" n="L04">方<hi rend="small">㆒</hi>。其中空虚。如<hi rend="small">㆓</hi>大囊<hi rend="small">㆒</hi>。上連<hi rend="small">㆓</hi>食道<hi rend="small">㆒</hi>。下接<hi rend="small">㆓</hi>小腸<hi rend="small">㆒</hi>。其官受<hi rend="small">㆓</hi>容水穀<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c009L05" type="column" n="L05">主<hi rend="small">㆓</hi>磨盪<hi rend="small">㆒</hi>。輸<hi rend="small">㆓</hi>之小腸<hi rend="small">㆒</hi>。腸胃篇曰。胃紆曲屈伸。平人絶穀篇曰。</ab>
+<ab xml:id="c009L06" type="column" n="L06">胃横屈受<hi rend="small">㆓</hi>水穀<hi rend="small">㆒</hi>。五藏別論曰。胃者。水穀之海。六府之大源</ab>
+<ab xml:id="c009L07" type="column" n="L07">也。腎者其色紫黯。有<hi rend="small">㆓</hi>兩枚<hi rend="small">㆒</hi>。位<hi rend="small">㆓</hi>五藏之下<hi rend="small">㆒</hi>。六府之後<hi rend="small">㆒</hi>。其官主<hi rend="small">㆓</hi></ab>
+<ab xml:id="c009L08" type="column" n="L08">泌<hi rend="small">㆓</hi>別水血<hi rend="small">㆒</hi>。痿論。謂<hi rend="small">㆓</hi>之水藏<hi rend="small">㆒</hi>。上古天眞論曰。腎主<hi rend="small">㆑</hi>水。其下有<hi rend="small">㆓</hi></ab>
+<ab xml:id="c009L09" type="column" n="L09">小腎二<hi rend="small">㆒</hi>。曰<hi rend="small">㆓</hi>命門<hi rend="small">㆒</hi><hi rend="small">㆑</hi>。<hi rend="small">案。與<hi rend="small">㆓</hi>素問所｜謂命門<hi rend="small">㆒</hi>異。</hi>三十六難曰。命門者。男子以</ab>
+<ab xml:id="c009L10" type="column" n="L10">藏<hi rend="small">㆑</hi>精。女子以繫<hi rend="small">㆑</hi>胞。膀胱。其色黯黄。位<hi rend="small">㆓</hi>少腹之下<hi rend="small">㆒</hi>。在<hi rend="small">㆓</hi>横骨之</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">上<hi rend="small">㆒</hi>。直<hi rend="small">㆓</hi>腸之前<hi rend="small">㆒</hi>。其状如<hi rend="small">㆓</hi>倒壺蘆<hi rend="small">㆒</hi>。上腹圓大。下頸窄小。其官潴</ab>
+<ab xml:id="c010R02" type="column" n="R02"><hi rend="small">㆑</hi>水下連<hi rend="small">㆓</hi>尿道<hi rend="small">㆒</hi>。小腸。其色淺黄。其形如<hi rend="small">㆑</hi>管。膜包<hi rend="small">㆓</hi>其外<hi rend="small">㆒</hi>。以<hi rend="small">㆑</hi>尺</ab>
+<ab xml:id="c010R03" type="column" n="R03">計<hi rend="small">㆑</hi>之。長二丈許。比<hi rend="small">㆓</hi>之大腸<hi rend="small">㆒</hi>。其形差<hi rend="small">ク</hi>細其質薄。名曰<hi rend="small">㆓</hi>薄腸<hi rend="small">㆒</hi>。其</ab>
+<ab xml:id="c010R04" type="column" n="R04">上口屈曲而連<hi rend="small">㆓</hi>胃下口<hi rend="small">㆒</hi>。自<hi rend="small">㆓</hi>右肋<hi rend="small">㆒</hi>嚮<hi rend="small">㆓</hi>左脇<hi rend="small">㆒</hi>。迂<hi rend="small">㆓</hi>囘臍上<hi rend="small">㆒</hi>。屈曲少</ab>
+<ab xml:id="c010R05" type="column" n="R05">腹<hi rend="small">㆒</hi>腸胃篇曰。小腸囘運環反十六曲<hi rend="small">㆒</hi>。大腸其形如<hi rend="small">㆓</hi>竹根<hi rend="small">㆒</hi>。長</ab>
+<ab xml:id="c010R06" type="column" n="R06">僅五尺許。比<hi rend="small">㆓</hi>之小腸<hi rend="small">㆒</hi>差大。其質堅厚。故曰<hi rend="small">㆓</hi>厚腸<hi rend="small">㆒</hi>。小腸盤<hi rend="small">㆓</hi>踞</ab>
+<ab xml:id="c010R07" type="column" n="R07">于内<hi rend="small">㆒</hi>。大腸環<hi rend="small">㆓</hi>曲于外<hi rend="small">㆒</hi>。其状為<hi rend="small">㆓</hi>大腸纒<hi rend="small">㆓</hi>小腸<hi rend="small">㆒</hi>。其官共主<hi rend="small">㆘</hi>化<hi rend="small">㆓</hi>精</ab>
+<ab xml:id="c010R08" type="column" n="R08">微<hi rend="small">㆒</hi>。輸<hi rend="small">㆓</hi>之膜外<hi rend="small">㆒</hi>。泌<hi rend="small">㆓</hi>糟粕<hi rend="small">㆒</hi>。導<hi rend="small">㆗</hi>之肛門<hi rend="small">㆖</hi>。本輸篇曰。大腸屬<hi rend="small">㆑</hi>上。小腸</ab>
+<ab xml:id="c010R09" type="column" n="R09">屬<hi rend="small">㆑</hi>下。三焦者。内經詳<hi rend="small">㆓</hi>其名状<hi rend="small">㆒</hi>。而難經言<hi rend="small">㆑</hi>無<hi rend="small">㆑</hi>形。後人疑<hi rend="small">㆑</hi>之紛</ab>
+<ab xml:id="c010R10" type="column" n="R10">紛不決。然難經問<hi rend="small">㆓</hi>難疑義之書<hi rend="small">㆒</hi>。有<hi rend="small">㆘</hi>與<hi rend="small">㆓</hi>素問<hi rend="small">㆒</hi>往往不<hi rend="small">㆓</hi>相合<hi rend="small">㆒</hi>者<hi rend="small">㆖</hi>。</ab>
+<ab xml:id="c010L01" type="column" n="L01">徐洄陳無擇張季明張介賔之徒。皆以為<hi rend="small">㆑</hi>有<hi rend="small">㆑</hi>形。近<hi rend="small">㆓</hi>于是<hi rend="small">㆒</hi>矣。</ab>
+<ab xml:id="c010L02" type="column" n="L02">今驗<hi rend="small">㆓</hi>之實物<hi rend="small">㆒</hi>。上焦者。蕃所<hi rend="small">㆑</hi>謂奇<hi rend="small">ケー</hi>縷<hi rend="small">ル</hi>管是也。中焦者。大<hi rend="small">タイ</hi>機<hi rend="small">キ</hi>里<hi rend="small">ル</hi></ab>
+<ab xml:id="c010L03" type="column" n="L03">爾是也。下焦者。奇<hi rend="small">ケー</hi>縷<hi rend="small">ル</hi>科<hi rend="small">クワ</hi>臼<hi rend="small">キウ</hi>是也。其官轉<hi rend="small">㆓</hi>化飲食<hi rend="small">㆒</hi>。造<hi rend="small">㆓</hi>釀氣血<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c010L04" type="column" n="L04">非<hi rend="small">㆓</hi>六腑之數<hi rend="small">㆒</hi>而何也。五藏別論曰。胃大腸小腸三焦膀胱。</ab>
+<ab xml:id="c010L05" type="column" n="L05">此五者。名曰<hi rend="small">㆓</hi>傳化之府<hi rend="small">㆒</hi>。上焦連<hi rend="small">㆓</hi>脾藏<hi rend="small">㆒</hi>。在<hi rend="small">㆓</hi>胃後<hi rend="small">㆒</hi>。歴<hi rend="small">㆓</hi>横膜<hi rend="small">㆒</hi>。縁<hi rend="small">㆓</hi>脊</ab>
+<ab xml:id="c010L06" type="column" n="L06">胂<hi rend="small">㆒</hi>。上行<hi rend="small">㆓</hi>胸中<hi rend="small">㆒</hi>。會<hi rend="small">㆓</hi>左肩下<hi rend="small">㆒</hi>。而入<hi rend="small">㆓</hi>絡脈<hi rend="small">㆒</hi>。營衛生會篇曰。上焦出<hi rend="small">㆓</hi></ab>
+<ab xml:id="c010L07" type="column" n="L07">于胃上口<hi rend="small">㆒</hi>。並<hi rend="small">㆑</hi>咽以上貫<hi rend="small">㆑</hi>膈而布<hi rend="small">㆓</hi>胸中<hi rend="small">㆒</hi>。又曰。中焦亦並<hi rend="small">㆓</hi>胃中<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c010L08" type="column" n="L08">而出<hi rend="small">㆓</hi>上焦之後<hi rend="small">㆒</hi>。此所<hi rend="small">㆑</hi>受<hi rend="small">㆑</hi>氣者。泌<hi rend="small">㆓</hi>糟粕<hi rend="small">㆒</hi>。蒸<hi rend="small">㆓</hi>津液<hi rend="small">㆒</hi>。化<hi rend="small">㆓</hi>其精微<hi rend="small">㆒</hi>。上</ab>
+<ab xml:id="c010L09" type="column" n="L09">注<hi rend="small">㆓</hi>于肺脈<hi rend="small">㆒</hi>。化而為<hi rend="small">㆑</hi>血。故曰<hi rend="small">㆓</hi>營血之府<hi rend="small">㆒</hi>。下焦者。別<hi rend="small">㆓</hi>迴腸<hi rend="small">㆒</hi>。注<hi rend="small">㆓</hi>于</ab>
+<ab xml:id="c010L10" type="column" n="L10">膀胱<hi rend="small">㆒</hi>。而滲入。故水穀常並居<hi rend="small">㆓</hi>胃中<hi rend="small">㆒</hi>。成<hi rend="small">㆓</hi>糟粕<hi rend="small">㆒</hi>。而俱下<hi rend="small">㆓</hi>于大腸<hi rend="small">㆒</hi>。</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">而成<hi rend="small">㆓</hi>下焦<hi rend="small">㆒</hi>。其官主<hi rend="small">㆓</hi>决瀆<hi rend="small">㆒</hi>。其名雖<hi rend="small">㆑</hi>有<hi rend="small">㆓</hi>三等<hi rend="small">㆒</hi>。所<hi rend="small">㆓</hi>以致<hi rend="small">㆓</hi>其功績<hi rend="small">㆒</hi>。即</ab>
+<ab xml:id="c011R02" type="column" n="R02">一也。此其大較。見<hi rend="small">㆓</hi>于經文<hi rend="small">㆒</hi>。而歴歴可<hi rend="small">㆑</hi>徴者。素難古書也。且</ab>
+<ab xml:id="c011R03" type="column" n="R03">詞致簡遠。非<hi rend="small">㆘</hi>深<hi rend="small">㆓</hi>於醫<hi rend="small">㆒</hi>者<hi rend="small">㆖</hi>。不<hi rend="small">㆑</hi>易<hi rend="small">㆓</hi>遽曉<hi rend="small">㆒</hi>。苟能熟<hi rend="small">㆓</hi>讀之<hi rend="small">㆒</hi>。則足<hi rend="small">㆓</hi>以觀<hi rend="small">㆓</hi></ab>
+<ab xml:id="c011R04" type="column" n="R04">醫經之一斑<hi rend="small">㆒</hi>矣。夫精神之運。氣血之行。係<hi rend="small">㆓</hi>天機之呼吸<hi rend="small">㆒</hi>而</ab>
+<ab xml:id="c011R05" type="column" n="R05">至<hi rend="small">㆔</hi>其所<hi rend="small">㆓</hi>以然<hi rend="small">㆒</hi>。則所<hi rend="small">㆑</hi>謂有<hi rend="small">㆓</hi>眞宰存<hi rend="small">㆒</hi>焉。自然之大數。非<hi rend="small">㆔</hi>人力可<hi rend="small">㆓</hi></ab>
+<ab xml:id="c011R06" type="column" n="R06">得而量知<hi rend="small">㆒</hi>也。乃聖人且就<hi rend="small">㆓</hi>其可<hi rend="small">㆑</hi>知者<hi rend="small">㆒</hi>。立<hi rend="small">㆓</hi>名數<hi rend="small">㆒</hi>。曰<hi rend="small">㆓</hi>精神<hi rend="small">㆒</hi>。曰<hi rend="small">㆓</hi>魂</ab>
+<ab xml:id="c011R07" type="column" n="R07">魄<hi rend="small">㆒</hi>。曰<hi rend="small">㆓</hi>藏府<hi rend="small">㆒</hi>。曰<hi rend="small">㆓</hi>經絡<hi rend="small">㆒</hi>曰<hi rend="small">㆓</hi>氣血<hi rend="small">㆒</hi>。曰<hi rend="small">㆓</hi>津液<hi rend="small">㆒</hi>。諄諄説示。令<hi rend="small">㆘</hi>人知<hi rend="small">㆗</hi>處<hi rend="small">㆓</hi>活</ab>
+<ab xml:id="c011R08" type="column" n="R08">物<hi rend="small">㆒</hi>之理<hi rend="small">㆖</hi>。其精密非<hi rend="small">㆔</hi>後醫所<hi rend="small">㆓</hi>能及<hi rend="small">㆒</hi>也。今探<hi rend="small">㆓</hi>死腸<hi rend="small">㆒</hi>。而求<hi rend="small">㆓</hi>其理<hi rend="small">㆒</hi>。猶<hi rend="small">㆘</hi></ab>
+<ab xml:id="c011R09" type="column" n="R09">剖<hi rend="small">㆓</hi>死馬<hi rend="small">㆒</hi>。而驗<hi rend="small">㆗</hi>騏驥<hi rend="small">㆖</hi>。觀<hi rend="small">㆑</hi>之無<hi rend="small">㆑</hi>益。不<hi rend="small">㆑</hi>觀亦無<hi rend="small">㆑</hi>損。如<hi rend="small">㆓</hi>藏府經絡<hi rend="small">㆒</hi>。軒</ab>
+<ab xml:id="c011R10" type="column" n="R10">岐既已講<hi rend="small">㆓</hi>明之<hi rend="small">㆒</hi>。蕃醫嘗<hi rend="small">㆓</hi>糟粕<hi rend="small">㆒</hi>。矜<hi rend="small">㆓</hi>新創<hi rend="small">㆒</hi>。不<hi rend="small">㆑</hi>知<hi rend="small">㆓</hi>其所<hi rend="small">㆓</hi>以立<hi rend="small">㆒</hi><hi rend="small">㆑</hi>教。而</ab>
+<ab xml:id="c011L01" type="column" n="L01">索<hi rend="small">㆓</hi>諸毫釐紛<unclear>頤</unclear>之中<hi rend="small">㆒</hi>。此荀卿所<hi rend="small">㆑</hi>云。以<hi rend="small">㆑</hi>指測<hi rend="small">㆑</hi>河。以<hi rend="small">㆑</hi>戈舂<hi rend="small">㆑</hi>黍<hi rend="small">㆒</hi>之</ab>
+<ab xml:id="c011L02" type="column" n="L02">類。多見<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>知<hi rend="small">㆓</hi>其量<hi rend="small">㆒</hi>焉。余嘗言。醫經者。天地性命藏府經絡</ab>
+<ab xml:id="c011L03" type="column" n="L03">之學。故語<hi rend="small">㆑</hi>常者居<hi rend="small">㆑</hi>多焉。經方者。陰陽虚實攻補温凉之書。</ab>
+<ab xml:id="c011L04" type="column" n="L04">故論<hi rend="small">㆑</hi>變者居<hi rend="small">㆑</hi>多焉。此二者。猶<hi rend="small">㆓</hi>兩輪之不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>偏廢<hi rend="small">㆒</hi>矣。知<hi rend="small">㆑</hi>常通</ab>
+<ab xml:id="c011L05" type="column" n="L05"><hi rend="small">㆑</hi>變。而醫之能事畢矣。</ab>
+<ab xml:id="c011L06" type="column" n="L06">頓劑</ab>
+<ab xml:id="c011L07" type="column" n="L07">製錬之法。初見<hi rend="small">㆓</hi>于周禮天官瘍醫<hi rend="small">㆒</hi>。鄭玄注云。五毒。五藥之有<hi rend="small">㆑</hi>毒</ab>
+<ab xml:id="c011L08" type="column" n="L08">者。今醫方。有<hi rend="small">㆓</hi>五毒之藥<hi rend="small">㆒</hi>。作<hi rend="small">㆑</hi>之合<hi rend="small">㆓</hi>黄礬<hi rend="small">㆒</hi>。置<hi rend="small">㆓</hi>石膽。丹砂。雄黄。磁石。其</ab>
+<ab xml:id="c011L09" type="column" n="L09">中<hi rend="small">㆒</hi>。燒<hi rend="small">㆑</hi>之。三日三夜。其烟上著者。以<hi rend="small">㆓</hi>雞羽<hi rend="small">㆒</hi>掃取<hi rend="small">㆑</hi>之。以注<hi rend="small">㆑</hi>創。惡肉破骨</ab>
+<ab xml:id="c011L10" type="column" n="L10">則盡出<hi rend="small">㆒</hi>。此即輕粉。粉霜。銀朱。生生乳之祖。案。外<hi rend="small">㆓</hi>傳輕粉<hi rend="small">㆒</hi>其來久</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">矣。内<hi rend="small">㆓</hi>服之<hi rend="small">㆒</hi>則以<hi rend="small">㆓</hi>中藏經明月丹<hi rend="small">㆒</hi>為<hi rend="small">㆑</hi>始。本草衍經曰。飛<hi rend="small">㆓</hi>錬水銀<hi rend="small">㆒</hi>。為<hi rend="small">㆓</hi></ab>
+<ab xml:id="c012R02" type="column" n="R02">輕粉<hi rend="small">㆒</hi>。醫家下<hi rend="small">㆑</hi>膈。最為<hi rend="small">㆓</hi>要藥<hi rend="small">㆒</hi>。聖惠方。直指方。宣明論。醫壘元戎。醫</ab>
+<ab xml:id="c012R03" type="column" n="R03">學統旨。並稱<hi rend="small">㆓</hi>其効<hi rend="small">㆒</hi>。李時珍曰。水銀乃至陰毒物。因<hi rend="small">㆔</hi>火煅<hi rend="small">㆓</hi>丹砂<hi rend="small">㆒</hi>而</ab>
+<ab xml:id="c012R04" type="column" n="R04">出。加<hi rend="small">㆓</hi>塩礬<hi rend="small">㆒</hi>錬而為<hi rend="small">㆓</hi>輕粉<hi rend="small">㆒</hi>。加<hi rend="small">㆓</hi>硫黄<hi rend="small">㆒</hi>升而為<hi rend="small">㆓</hi>銀朱<hi rend="small">㆒</hi>。輕飛靈變。化<hi rend="small">㆓</hi>純陰<hi rend="small">㆒</hi></ab>
+<ab xml:id="c012R05" type="column" n="R05">為<hi rend="small">㆓</hi>燥烈<hi rend="small">㆒</hi>。其性走而不<hi rend="small">㆑</hi>守。善却<hi rend="small">㆓</hi>痰涎<hi rend="small">㆒</hi>。消<hi rend="small">㆓</hi>積滯<hi rend="small">㆒</hi>。故水腫。風疾。濕熱。毒</ab>
+<ab xml:id="c012R06" type="column" n="R06">瘡。皆被<hi rend="small">㆑</hi>劫。從<hi rend="small">㆓</hi>齒齦<hi rend="small">㆒</hi>而出。邪欝為<hi rend="small">㆑</hi>之暫開。而疾亦因以愈。若服<hi rend="small">㆑</hi>之</ab>
+<ab xml:id="c012R07" type="column" n="R07">過<hi rend="small">㆑</hi>劑或不<hi rend="small">㆑</hi>得<hi rend="small">㆑</hi>法。則毒氣被<hi rend="small">㆑</hi>竄入<hi rend="small">㆓</hi>經絡筋骨<hi rend="small">㆒</hi>。莫<hi rend="small">㆓</hi>之能出<hi rend="small">㆒</hi>。痰涎既去。</ab>
+<ab xml:id="c012R08" type="column" n="R08">血液耗亡。筋骨失<hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>養。營衛不<hi rend="small">㆑</hi>從。變為<hi rend="small">㆓</hi>筋攣骨痛<hi rend="small">㆒</hi>。發為<hi rend="small">㆓</hi>癰腫疳</ab>
+<ab xml:id="c012R09" type="column" n="R09">漏<hi rend="small">㆒</hi>。或手足皸裂。蟲癬頑痺。經年累月。遂成<hi rend="small">㆓</hi>癈痼<hi rend="small">㆒</hi>。其害無<hi rend="small">㆑</hi>窮。蕃土</ab>
+<ab xml:id="c012R10" type="column" n="R10">所<hi rend="small">㆑</hi>製。升汞。甘汞。加<hi rend="small">カ</hi>羅<hi rend="small">ル</hi>蔑<hi rend="small">メ</hi>兜<hi rend="small">ル</hi>等。與<hi rend="small">㆓</hi>輕粉生生乳<hi rend="small">㆒</hi>同。今試<hi rend="small">㆑</hi>之。頓劑於<hi rend="small">㆓</hi></ab>
+<ab xml:id="c012L01" type="column" n="L01">黴毒<hi rend="small">㆒</hi>。神効靈驗。非<hi rend="small">㆓</hi>他藥所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>及。使<hi rend="small">㆘</hi>膏盲廢疾<hi rend="small">㆒</hi>。収<hi rend="small">㆗</hi>功於數旬之間<hi rend="small">㆖</hi>。可</ab>
+<ab xml:id="c012L02" type="column" n="L02"><hi rend="small">㆑</hi>謂<hi rend="small">㆓</hi>奇特<hi rend="small">㆒</hi>矣。但用<hi rend="small">㆑</hi>之須<hi rend="small">㆓</hi>慎不<hi rend="small">㆑</hi>失<hi rend="small">㆓</hi>其機<hi rend="small">㆒</hi>已。</ab>
+<ab xml:id="c012L03" type="column" n="L03">附</ab>
+<ab xml:id="c012L04" type="column" n="L04">製<hi rend="small">㆓</hi>輕粉法<hi rend="small">㆒</hi></ab>
+<ab xml:id="c012L05" type="column" n="L05">水銀<hi rend="small">一両</hi>　白礬<hi rend="small">二両</hi>食塩<hi rend="small">一両</hi></ab>
+<ab xml:id="c012L06" type="column" n="L06">右三味。同研不<hi rend="small">㆑</hi>見<hi rend="small">㆑</hi>星。鋪<hi rend="small">㆓</hi>於鐵器内<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>小烏盆<hi rend="small">㆒</hi>覆<hi rend="small">㆑</hi>之。篩<hi rend="small">㆓</hi>竈灰<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c012L07" type="column" n="L07">塩水和<hi rend="small">㆑</hi>封<hi rend="small">㆓</hi>固盆口<hi rend="small">㆒</hi>。用<hi rend="small">㆑</hi>炭打二炷香。取開則粉上附<hi rend="small">㆓</hi>於盆面<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c012L08" type="column" n="L08">其白如<hi rend="small">㆑</hi>雪。<hi rend="small">今世煆法分量。不<hi rend="small">㆘</hi>與<hi rend="small">㆓</hi>｜古法<hi rend="small">㆒</hi>同<hi rend="small">㆖</hi>。蓋從<hi rend="small">㆓</hi>簡便<hi rend="small">㆒</hi>也。</hi>續日本紀。　元明天皇和</ab>
+<ab xml:id="c012L09" type="column" n="L09">同六年。伊勢國。始獻<hi rend="small">㆓</hi>水銀粉<hi rend="small">㆒</hi>。今藥鋪所<hi rend="small">㆑</hi>鬻者。亦出<hi rend="small">㆓</hi>于勢州</ab>
+<ab xml:id="c012L10" type="column" n="L10">射和<hi rend="small">㆒</hi>。</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">製<hi rend="small">㆓</hi>生生乳法<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c013R02" type="column" n="R02">詳見<hi rend="small">㆓</hi>于徽瘡秘錄<hi rend="small">㆒</hi>。然煅法迂曲。後學不<hi rend="small">㆑</hi>易<hi rend="small">㆓</hi>遽曉<hi rend="small">㆒</hi>。蓋陳氏奇</ab>
+<ab xml:id="c013R03" type="column" n="R03">其術<hi rend="small">㆒</hi>耳。老友尾臺士超傳<hi rend="small">㆓</hi>東洞翁秘法<hi rend="small">㆒</hi>。極為<hi rend="small">㆓</hi>簡易<hi rend="small">㆒</hi>因錄<hi rend="small">㆑</hi>之</ab>
+<ab xml:id="c013R04" type="column" n="R04">於左</ab>
+<ab xml:id="c013R05" type="column" n="R05">消石<hi rend="small">十六錢</hi>礬石<hi rend="small">十二錢</hi>緑礬<hi rend="small">十八錢</hi>食塩<hi rend="small">三錢</hi>青塩<hi rend="small">三錢五分｜用<hi rend="small">㆓</hi>戎塩</hi></ab>
+<ab xml:id="c013R06" type="column" n="R06">雲母<hi rend="small">㆒</hi><hi rend="small">二錢五分用<hi rend="small">㆓</hi>漢産<hi rend="small">㆒</hi>。｜浸<hi rend="small">㆓</hi>塩水<hi rend="small">㆒</hi>。日乾為<hi rend="small">㆑</hi>末。</hi>礬石<hi rend="small">三錢火煅。｜烟盡為<hi rend="small">㆑</hi>度。</hi>水銀<hi rend="small">十二錢</hi></ab>
+<ab xml:id="c013R07" type="column" n="R07">右八味。各別為<hi rend="small">㆑</hi>末。合<hi rend="small">㆓</hi>入水銀<hi rend="small">㆒</hi>。煉用<hi rend="small">㆓</hi>津唾<hi rend="small">㆒</hi>。搗數千杵。以<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>觀</ab>
+<ab xml:id="c013R08" type="column" n="R08"><hi rend="small">㆑</hi>星為<hi rend="small">㆑</hi>度。安<hi rend="small">㆓</hi>放瓦器中<hi rend="small">㆒</hi>。<hi rend="small">即今｜戸窯</hi>向<hi rend="small">㆑</hi>底附着。乃蓋<hi rend="small">㆑</hi>之。銅線縛<hi rend="small">㆑</hi>之。塩</ab>
+<ab xml:id="c013R09" type="column" n="R09">泥固封。藏過<hi rend="small">㆓</hi>五旬<hi rend="small">㆒</hi>。倒<hi rend="small">㆑</hi>器埋<hi rend="small">㆓</hi>之地中<hi rend="small">㆒</hi>。底出<hi rend="small">㆓</hi>地寸許<hi rend="small">㆒</hi>。加<hi rend="small">㆓</hi>火其上<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c013R10" type="column" n="R10">用<hi rend="small">㆑</hi>炭率三斤。炭盡起<hi rend="small">㆑</hi>器。待<hi rend="small">㆓</hi>火氣消<hi rend="small">㆒</hi>發<hi rend="small">㆑</hi>封。乳滴著<hi rend="small">㆓</hi>蓋裏<hi rend="small">㆒</hi>。状如<hi rend="small">㆓</hi></ab>
+<ab xml:id="c013L01" type="column" n="L01">束針<hi rend="small">㆒</hi>取出聽用。</ab>
+<ab xml:id="c013L02" type="column" n="L02">熨法</ab>
+<ab xml:id="c013L03" type="column" n="L03">温<hi rend="small">㆓</hi>散凝寒<hi rend="small">㆒</hi>。通<hi rend="small">㆓</hi>暢血氣<hi rend="small">㆒</hi>。是熨法之所<hi rend="small">㆑</hi>主。故古昔與<hi rend="small">㆑</hi>灸代用。拘急攣</ab>
+<ab xml:id="c013L04" type="column" n="L04">縮痛痺不仁。凡係<hi rend="small">㆓</hi>血氣之凝結<hi rend="small">㆒</hi>者。一切用<hi rend="small">㆑</hi>之。血氣形志篇曰。形</ab>
+<ab xml:id="c013L05" type="column" n="L05">苦志樂。病生<hi rend="small">㆓</hi>於筋<hi rend="small">㆒</hi>。治<hi rend="small">㆑</hi>之以<hi rend="small">㆓</hi>熨引<hi rend="small">㆒</hi>。<hi rend="small">注云熨。謂<hi rend="small">㆓</hi>藥｜熨<hi rend="small">㆒</hi>。引謂<hi rend="small">㆓</hi>導引<hi rend="small">㆒</hi>。</hi>壽夭剛柔篇曰。寒</ab>
+<ab xml:id="c013L06" type="column" n="L06">痺之為<hi rend="small">㆑</hi>病也。留而不<hi rend="small">㆑</hi>去。時痛而皮不仁。以<hi rend="small">㆑</hi>藥熨<hi rend="small">㆑</hi>之。用<hi rend="small">㆓</hi>淳酒二十</ab>
+<ab xml:id="c013L07" type="column" n="L07">升。蜀椒一升。乾薑一斤。桂心一斤<hi rend="small">㆒</hi>。凡四種。皆咬咀。漬<hi rend="small">㆓</hi>酒中<hi rend="small">㆒</hi>。用<hi rend="small">㆓</hi>綿</ab>
+<ab xml:id="c013L08" type="column" n="L08">絮一斤<hi rend="small">㆒</hi>。細白布四丈<hi rend="small">㆒</hi>。并内<hi rend="small">㆓</hi>酒中<hi rend="small">㆒</hi>。置<hi rend="small">㆓</hi>酒馬矢温中<hi rend="small">㆒</hi>。蓋封塗勿<hi rend="small">㆑</hi>使<hi rend="small">㆑</hi>泄。</ab>
+<ab xml:id="c013L09" type="column" n="L09">又刺節眞邪篇曰。治<hi rend="small">㆑</hi>厥者。必先熨調<hi rend="small">㆓</hi>和其經<hi rend="small">㆒</hi>。掌與<hi rend="small">㆑</hi>腋。肘與<hi rend="small">㆑</hi>脚。項</ab>
+<ab xml:id="c013L10" type="column" n="L10">與<hi rend="small">㆑</hi>脊。以調<hi rend="small">㆑</hi>之。火氣已通。血脈乃行<hi rend="small">㆒</hi>。扁鵲療<hi rend="small">㆓</hi>虢太子尸厥<hi rend="small">㆒</hi>。為<hi rend="small">㆓</hi>五分</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">之熨<hi rend="small">㆒</hi>。見<hi rend="small">㆓</hi>于史記本傳<hi rend="small">㆒</hi>。中藏經曰。宜<hi rend="small">㆓</hi>蒸熨<hi rend="small">㆒</hi>。而不<hi rend="small">㆓</hi>蒸熨<hi rend="small">㆒</hi>則令<hi rend="small">㆘</hi><hi rend="small">㆑</hi>人冷氣</ab>
+<ab xml:id="c014R02" type="column" n="R02">潛伏。漸成<hi rend="small">㆗</hi>痺厥<hi rend="small">㆖</hi>。不<hi rend="small">㆑</hi>當<hi rend="small">㆓</hi>蒸熨<hi rend="small">㆒</hi>。而蒸熨則使<hi rend="small">㆘</hi><hi rend="small">㆑</hi>人陽氣偏行陰氣内聚<hi rend="small">㆖</hi>。</ab>
+<ab xml:id="c014R03" type="column" n="R03">千金及翼方。外臺。載<hi rend="small">㆓</hi>熨癥諸方<hi rend="small">㆒</hi>。聖濟用<hi rend="small">㆓</hi>蔥白<hi rend="small">㆒</hi>熨<hi rend="small">㆓</hi>臍下<hi rend="small">㆒</hi>。又用<hi rend="small">㆓</hi>黑豆<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c014R04" type="column" n="R04">熨<hi rend="small">㆓</hi>前後心<hi rend="small">㆒</hi>。或用<hi rend="small">㆓</hi>炒塩醋灰<hi rend="small">㆒</hi>。亦水玄珠。有<hi rend="small">㆓</hi>熨<hi rend="small">㆑</hi>臍方<hi rend="small">㆒</hi>。又有<hi rend="small">㆘</hi>熨<hi rend="small">㆓</hi>白虎歴</ab>
+<ab xml:id="c014R05" type="column" n="R05">節風<hi rend="small">㆒</hi>方<hi rend="small">㆖</hi>。蕃醫以<hi rend="small">㆓</hi>蒟蒻<hi rend="small">㆒</hi>熨<hi rend="small">㆓</hi>心腹<hi rend="small">㆒</hi>。即張景岳罨熨法。</ab>
+<ab xml:id="c014R06" type="column" n="R06">灌水</ab>
+<ab xml:id="c014R07" type="column" n="R07">灌水之法。其來尚矣。倉公傳。傷寒論。皆及<hi rend="small">㆑</hi>之。玉函經曰。過經成<hi rend="small">㆓</hi></ab>
+<ab xml:id="c014R08" type="column" n="R08">壞病<hi rend="small">㆒</hi>。鍼藥所<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>制。與<hi rend="small">㆓</hi><hi rend="small">㆑</hi>水灌<hi rend="small">㆓</hi>枯槁<hi rend="small">㆒</hi>。陽氣微散。身寒温<hi rend="small">㆑</hi>衣覆汗出</ab>
+<ab xml:id="c014R09" type="column" n="R09">表裏通利。其病即除<hi rend="small">㆒</hi>。華佗療<hi rend="small">㆓</hi>婦人寒熱注病<hi rend="small">㆒</hi>。用<hi rend="small">㆓</hi>冷水<hi rend="small">㆒</hi>灌<hi rend="small">㆑</hi>之。千金。</ab>
+<ab xml:id="c014R10" type="column" n="R10">外臺。治<hi rend="small">㆓</hi>石發<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>冷水洗浴之法<hi rend="small">㆒</hi>。南史載<hi rend="small">㆘</hi>徐嗣伯用<hi rend="small">㆓</hi>灌水<hi rend="small">㆒</hi>治<hi rend="small">㆗</hi>房伯</ab>
+<ab xml:id="c014L01" type="column" n="L01">玉之病<hi rend="small">㆖</hi>。張戴之浴<hi rend="small">㆓</hi>痘兒<hi rend="small">㆒</hi>。出<hi rend="small">㆓</hi>于儒門事親<hi rend="small">㆒</hi>。他衂血不<hi rend="small">㆑</hi>止。用<hi rend="small">㆓</hi>新水<hi rend="small">㆒</hi>隨<hi rend="small">㆓</hi></ab>
+<ab xml:id="c014L02" type="column" n="L02">左右<hi rend="small">㆒</hi>洗<hi rend="small">㆑</hi>足。及冷水噀<hi rend="small">㆑</hi>面。冷水浸<hi rend="small">㆑</hi>紙貼<hi rend="small">㆓</hi>顖上<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>熨斗<hi rend="small">㆒</hi>熨<hi rend="small">㆑</hi>之。金瘡血</ab>
+<ab xml:id="c014L03" type="column" n="L03">出不<hi rend="small">㆑</hi>止。冷水浸<hi rend="small">㆑</hi>之即止。共見<hi rend="small">㆓</hi>于本草綱目中<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c014L04" type="column" n="L04">脚湯</ab>
+<ab xml:id="c014L05" type="column" n="L05">五常政大論曰。行<hi rend="small">㆓</hi>水漬<hi rend="small">㆒</hi><hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。<hi rend="small">注。謂<hi rend="small">㆓</hi>湯｜浸漬<hi rend="small">㆒</hi>也。</hi>陰陽應象大論曰。其有<hi rend="small">㆑</hi>邪者。</ab>
+<ab xml:id="c014L06" type="column" n="L06">漬<hi rend="small">㆑</hi>形以為<hi rend="small">㆑</hi>汗<hi rend="small">㆒</hi>。玉機眞藏論曰。脾風可<hi rend="small">㆑</hi>浴<hi rend="small">㆒</hi>。金匱附方。有<hi rend="small">㆓</hi>礬石湯浸</ab>
+<ab xml:id="c014L07" type="column" n="L07"><hi rend="small">㆑</hi>脚。巢源曰。邪氣在<hi rend="small">㆑</hi>表。洗浴發汗即愈<hi rend="small">㆒</hi>。外臺。引<hi rend="small">㆓</hi>文仲捋<hi rend="small">㆑</hi>脚方<hi rend="small">㆒</hi>。水煮<hi rend="small">㆓</hi></ab>
+<ab xml:id="c014L08" type="column" n="L08">杉木<hi rend="small">㆒</hi>。浸捋<hi rend="small">㆑</hi>脚。去<hi rend="small">㆓</hi>腫滿<hi rend="small">㆒</hi>。大驗<hi rend="small">㆒</hi>。　皇國亦有<hi rend="small">㆓</hi>湯漬法<hi rend="small">㆒</hi>。見<hi rend="small">㆓</hi>于榮花物語<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c014L09" type="column" n="L09">本草衍義曰。熱湯助<hi rend="small">㆓</hi>陽氣<hi rend="small">㆒</hi>。行<hi rend="small">㆓</hi>經絡<hi rend="small">㆒</hi>。患<hi rend="small">㆓</hi>風冷氣痺<hi rend="small">㆒</hi>之人。多以<hi rend="small">㆑</hi>湯漂</ab>
+<ab xml:id="c014L10" type="column" n="L10"><hi rend="small">㆑</hi>脚至<hi rend="small">㆓</hi>膝上<hi rend="small">㆒</hi>。厚覆使<hi rend="small">㆔</hi>汗出<hi rend="small">㆓</hi>周身<hi rend="small">㆒</hi>。然亦別有<hi rend="small">㆑</hi>藥。亦終假<hi rend="small">㆓</hi>陽氣<hi rend="small">㆒</hi>而行爾。</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">四時暴泄利。四肢冷。臍腹疼。深坐<hi rend="small">㆓</hi>湯中<hi rend="small">㆒</hi>浸至<hi rend="small">㆓</hi>腹上<hi rend="small">㆒</hi>。頻頻作<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。又</ab>
+<ab xml:id="c015R02" type="column" n="R02">曰。生陽諸<hi rend="small">㆑</hi>藥。無<hi rend="small">㆑</hi>速<hi rend="small">㆑</hi>於<hi rend="small">㆑</hi>此<hi rend="small">㆒</hi>。朱慎人治<hi rend="small">㆓</hi>風疾<hi rend="small">㆒</hi>。掘<hi rend="small">㆑</hi>坑。令<hi rend="small">㆓</hi>坐<hi rend="small">㆓</hi>坑内<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>熱湯<hi rend="small">㆒</hi></ab>
+<ab xml:id="c015R03" type="column" n="R03">淋<hi rend="small">㆑</hi>之。良久以<hi rend="small">㆑</hi>簟<hi rend="small"><unclear>テン</unclear>｜<unclear>タカムシロ</unclear></hi>蓋<hi rend="small">㆑</hi>之。汗出而愈<hi rend="small">㆒</hi>。聖惠方。有<hi rend="small">㆘</hi>淋<hi rend="small">㆓</hi>濕瘡<hi rend="small">㆒</hi>之法<hi rend="small">㆒</hi>博愛</ab>
+<ab xml:id="c015R04" type="column" n="R04">心鑑。治<hi rend="small">㆓</hi>痘瘡頂陷<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>水楊湯<hi rend="small">㆒</hi>。諸如<hi rend="small">㆑</hi>是類。不<hi rend="small">㆑</hi>暇<hi rend="small">㆓</hi>僂指<hi rend="small">㆒</hi>。姑抄<hi rend="small">㆓</hi>一二資<hi rend="small">㆓</hi></ab>
+<ab xml:id="c015R05" type="column" n="R05">攻閱<hi rend="small">㆒</hi></ab>
+<ab xml:id="c015R06" type="column" n="R06">酒劑</ab>
+<ab xml:id="c015R07" type="column" n="R07">醪醴見<hi rend="small">㆓</hi>于素問<hi rend="small">㆒</hi>然上古所<hi rend="small">㆑</hi>作。不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>知<hi rend="small">㆓</hi>其法<hi rend="small">㆒</hi>。扁鵲傳曰。其在<hi rend="small">㆓</hi>腸胃<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c015R08" type="column" n="R08">酒醪之所<hi rend="small">㆑</hi>及也<hi rend="small">㆒</hi>。仲景氏之方。八味丸。土瓜根散。赤丸。天雄散四</ab>
+<ab xml:id="c015R09" type="column" n="R09">方。各以<hi rend="small">㆑</hi>酒服<hi rend="small">㆑</hi>之。下瘀血湯一方。以<hi rend="small">㆑</hi>酒煮<hi rend="small">㆑</hi>之。麻黄醇酒湯。以<hi rend="small">㆓</hi>美清</ab>
+<ab xml:id="c015R10" type="column" n="R10">酒五升<hi rend="small">㆒</hi>煮<hi rend="small">㆑</hi>之<hi rend="small">漢書師古注。醇酒｜不<hi rend="small">㆑</hi>澆。謂<hi rend="small">㆓</hi>厚酒<hi rend="small">㆒</hi>也。</hi>芎歸膠艾湯。炙甘草湯。當歸四</ab>
+<ab xml:id="c015L01" type="column" n="L01">逆加呉茱萸生姜湯。鼈甲煎丸。清酒與<hi rend="small">㆑</hi>水合煮<hi rend="small">㆑</hi>之。<hi rend="small">案。周禮酒正。｜辨<hi rend="small">㆓</hi>三酒之物<hi rend="small">㆒</hi>。</hi></ab>
+<ab xml:id="c015L02" type="column" n="L02"><hi rend="small">一曰事酒。二曰昔酒。三曰清酒。鄭注。清酒｜今之冬釀。夏成者也。蓋謂<hi rend="small">㆓</hi>無灰清酒<hi rend="small">㆒</hi>也。</hi>其他大猪膽汁導法</ab>
+<ab xml:id="c015L03" type="column" n="L03">之法醋。<hi rend="small">案。法醋。諸本草。無<hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>考。｜成本。無<hi rend="small">㆓</hi>法字<hi rend="small">㆒</hi>。似<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>従。</hi>苦酒湯。黄耆芍藥桂枝苦酒湯</ab>
+<ab xml:id="c015L04" type="column" n="L04">之苦酒。<hi rend="small">陶弘景曰。醋亦謂<hi rend="small">㆓</hi>之醯<hi rend="small">㆒</hi>。｜以<hi rend="small">㆑</hi>有<hi rend="small">㆓</hi>苦味<hi rend="small">㆒</hi>俗呼<hi rend="small">㆓</hi>苦酒<hi rend="small">㆒</hi>。</hi>及美酒醯。<hi rend="small">魏氏曰。美酒醯。即人｜家家製社醋。是也。</hi></ab>
+<ab xml:id="c015L05" type="column" n="L05">括蔞薤白白酒湯。括蔞薤白半夏湯之白酒。皆酒劑也。<hi rend="small">案。白酒。｜始見<hi rend="small">㆓</hi>于</hi></ab>
+<ab xml:id="c015L06" type="column" n="L06"><hi rend="small">靈樞經筋篇<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>白酒<hi rend="small">㆒</hi>和<hi rend="small">㆑</hi>桂。且飲<hi rend="small">㆓</hi>美酒<hi rend="small">㆒</hi>。仲景所<hi rend="small">㆑</hi>用。白酒未<hi rend="small">㆑</hi>詳<hi rend="small">㆓</hi>其製<hi rend="small">㆒</hi>。｜千金方。白酒作<hi rend="small">㆓</hi>白酨漿<hi rend="small">㆒</hi>。或作<hi rend="small">㆓</hi>白酨酒<hi rend="small">㆒</hi>。外臺亦同。今從<hi rend="small">㆑</hi>之。用<hi rend="small">㆑</hi>酢者。</hi></ab>
+<ab xml:id="c015L07" type="column" n="L07"><hi rend="small">蓋取<hi rend="small">㆓</hi>之於豁胃利氣<hi rend="small">㆒</hi>。其造法。詳見<hi rend="small">㆓</hi>于本草蒙筌<hi rend="small">㆒</hi>。蓋仲景之方。出<hi rend="small">㆓</hi>｜於諸家<hi rend="small">㆒</hi>。故曰<hi rend="small">㆓</hi>法醋<hi rend="small">㆒</hi>曰<hi rend="small">㆓</hi>苦酒<hi rend="small">㆒</hi>曰<hi rend="small">㆓</hi>白酒<hi rend="small">㆒</hi>。皆因<hi rend="small">㆓</hi>古人所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>傳。異<hi rend="small">㆓</hi>其稱謂<hi rend="small">㆒</hi>耳。</hi></ab>
+<ab xml:id="c015L08" type="column" n="L08">又肘後。千金。外臺。諸書。並載<hi rend="small">㆓</hi>酒劑之方<hi rend="small">㆒</hi>。皆取<hi rend="small">㆘</hi>于宣<hi rend="small">㆓</hi>通血脈<hi rend="small">㆒</hi>開<hi rend="small">㆗</hi>發</ab>
+<ab xml:id="c015L09" type="column" n="L09">壅滯<hi rend="small">㆖</hi>。蓋以<hi rend="small">㆓</hi>酒性慓悍<hi rend="small">㆒</hi>。能行<hi rend="small">㆓</hi>藥勢<hi rend="small">㆒</hi>也。凡急患長恙。血虚氣滯。久寒</ab>
+<ab xml:id="c015L10" type="column" n="L10">痼冷。偏枯不遂。拘攣痺厥之類。宜<hi rend="small">㆓</hi>常服<hi rend="small">㆒</hi><hi rend="small">㆑</hi>之。然因<hi rend="small">㆓</hi>藥之隊伍<hi rend="small">㆒</hi>。功用</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">各異。蕃有<hi rend="small">㆘</hi>稱<hi rend="small">㆓</hi>丁<hi rend="small">チン</hi>幾<hi rend="small">キ</hi>去<hi rend="small">チー</hi>尓<hi rend="small">ル</hi><hi rend="small">㆒</hi>者<hi rend="small">㆖</hi>。浸<hi rend="small">㆓</hi>藥於燒酒<hi rend="small">㆒</hi>。臨<hi rend="small">㆑</hi>時用<hi rend="small">㆑</hi>之。蓋做<hi rend="small">㆔</hi>瞑<hi rend="small">㆓</hi>於紅</ab>
+<ab xml:id="c016R02" type="column" n="R02">藍花酒<hi rend="small">㆒</hi>也。然丁<hi rend="small">チン</hi>幾<hi rend="small">キ</hi>。羅<hi rend="small">ラ</hi>宇<hi rend="small">ウ</hi>多<hi rend="small">タ</hi>。蒲<hi rend="small">ホ</hi>布<hi rend="small">フ</hi>満<hi rend="small">マン</hi>。原屬<hi rend="small">㆓</hi>劫劑<hi rend="small">㆒</hi>。不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>輕用<hi rend="small">㆒</hi>也。</ab>
+<ab xml:id="c016R03" type="column" n="R03">附</ab>
+<ab xml:id="c016R04" type="column" n="R04">案。燒酒非<hi rend="small">㆓</hi>古法<hi rend="small">㆒</hi>。自<hi rend="small">㆓</hi>元之時<hi rend="small">㆒</hi>始。蓋係<hi rend="small">㆓</hi>蒙古人之製<hi rend="small">㆒</hi>。其味辛烈</ab>
+<ab xml:id="c016R05" type="column" n="R05">燥猛。過飲則傷<hi rend="small">㆑</hi>胃爛<hi rend="small">㆑</hi>腸。不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>充<hi rend="small">㆓</hi>藥料<hi rend="small">㆒</hi>。<hi rend="small">其造法。用<hi rend="small">㆓</hi>濃酒<hi rend="small">㆒</hi>。和<hi rend="small">㆑</hi>糟｜入<hi rend="small">㆑</hi>甑。蒸令<hi rend="small">㆓</hi>氣上<hi rend="small">㆒</hi>。用<hi rend="small">㆑</hi>器</hi></ab>
+<ab xml:id="c016R06" type="column" n="R06"><hi rend="small">承<hi rend="small">㆓</hi>取滴露<hi rend="small">㆒</hi>。其清如<hi rend="small">㆑</hi>水。味極峻烈。入口如<hi rend="small">㆑</hi>燃。故曰<hi rend="small">㆓</hi>火｜酒<hi rend="small">㆒</hi>。後世以<hi rend="small">㆓</hi>糯米。大麥。葡萄等<hi rend="small">㆒</hi>造<hi rend="small">㆑</hi>之。其造法甚簡。</hi>漢土單</ab>
+<ab xml:id="c016R07" type="column" n="R07">稱<hi rend="small">㆑</hi>酒。為<hi rend="small">㆓</hi>藥用<hi rend="small">㆒</hi>者。專用<hi rend="small">㆓</hi>糯米<hi rend="small">㆒</hi>造<hi rend="small">㆑</hi>之。最為<hi rend="small">㆓</hi>上品<hi rend="small">㆒</hi>。黍粟次<hi rend="small">㆑</hi>之。用<hi rend="small">㆓</hi>粳</ab>
+<ab xml:id="c016R08" type="column" n="R08">米<hi rend="small">㆒</hi>者少。蓋漢土之粳。不<hi rend="small">㆑</hi>及<hi rend="small">㆓</hi>　本邦之粳<hi rend="small">㆒</hi>。我粳與<hi rend="small">㆓</hi>彼糯<hi rend="small">㆒</hi>等。故</ab>
+<ab xml:id="c016R09" type="column" n="R09">入<hi rend="small">㆑</hi>藥者。宜<hi rend="small">㆑</hi>用<hi rend="small">㆘</hi>粳製無<hi rend="small">㆑</hi>灰者<hi rend="small">㆖</hi>。蓋酒者熟穀之精液。故其氣慓</ab>
+<ab xml:id="c016R10" type="column" n="R10">悍滑利。大温有<hi rend="small">㆑</hi>毒。其功則行<hi rend="small">㆑</hi>氣和<hi rend="small">㆑</hi>血解<hi rend="small">㆑</hi>欝逐<hi rend="small">㆑</hi>瘀。煖<hi rend="small">㆑</hi>寒消<hi rend="small">㆑</hi>食。</ab>
+<ab xml:id="c016L01" type="column" n="L01">散<hi rend="small">㆓</hi>風濕<hi rend="small">㆒</hi>。除<hi rend="small">㆓</hi>邪穢<hi rend="small">㆒</hi>。利<hi rend="small">㆓</hi>水道<hi rend="small">㆒</hi>。滑<hi rend="small">㆓</hi>大腸<hi rend="small">㆒</hi>。解<hi rend="small">㆓</hi>禽魚及百菓之毒<hi rend="small">㆒</hi>。導引</ab>
+<ab xml:id="c016L02" type="column" n="L02">諸藥<hi rend="small">㆒</hi>。運<hi rend="small">㆓</hi>輸全身<hi rend="small">㆒</hi>。莫<hi rend="small">㆓</hi>此為<hi rend="small">㆑</hi>捷<hi rend="small">㆒</hi>。然過飲則傷<hi rend="small">㆑</hi>神損<hi rend="small">㆑</hi>壽。亂<hi rend="small">㆑</hi>氣動<hi rend="small">㆑</hi>血</ab>
+<ab xml:id="c016L03" type="column" n="L03">其功不<hi rend="small">㆑</hi>掩<hi rend="small">㆑</hi>害。乃如<hi rend="small">㆓</hi>美淋酒。忍冬酒。保命酒。泡盛火酒等<hi rend="small">㆒</hi>。殊</ab>
+<ab xml:id="c016L04" type="column" n="L04">醇濃者。並不<hi rend="small">㆑</hi>宜<hi rend="small">㆓</hi>藥用<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c016L05" type="column" n="L05">製錬</ab>
+<ab xml:id="c016L06" type="column" n="L06">蕃醫。錬<hi rend="small">㆓</hi>化藥材<hi rend="small">㆒</hi>。取<hi rend="small">㆓</hi>其精液<hi rend="small">㆒</hi>。名曰<hi rend="small">㆓</hi>製錬術<hi rend="small">㆒</hi>。其類有<hi rend="small">㆓</hi>數品<hi rend="small">㆒</hi>。蒸餾取<hi rend="small">㆓</hi>藥</ab>
+<ab xml:id="c016L07" type="column" n="L07">露<hi rend="small">㆒</hi>。及分<hi rend="small">㆓</hi>析塩性。土質。護<hi rend="small">ゴ</hi>謨<hi rend="small">ム</hi>。華<hi rend="small">ハ</hi>爾<hi rend="small">ル</hi>斯<hi rend="small">ス</hi>之類<hi rend="small">㆒</hi>。其製法。並見<hi rend="small">㆓</hi>泰西水法。</ab>
+<ab xml:id="c016L08" type="column" n="L08">舎密開宗。和蘭藥鏡<hi rend="small">㆒</hi>。而其煎熬者。浸<hi rend="small">㆑</hi>酒者。淮南三十六水法。抱</ab>
+<ab xml:id="c016L09" type="column" n="L09">朴子等書。既發<hi rend="small">㆓</hi>其端<hi rend="small">㆒</hi>矣。磺水與<hi rend="small">㆓</hi>藕打<hi rend="small">㆒</hi>合。則為<hi rend="small">㆓</hi>膽礬<hi rend="small">㆒</hi>。與<hi rend="small">㆑</hi>鐵合則為<hi rend="small">㆓</hi></ab>
+<ab xml:id="c016L10" type="column" n="L10">青礬<hi rend="small">㆒</hi>之説。亦本<hi rend="small">㆓</hi>于道家修錬術<hi rend="small">㆒</hi>。他本草所<hi rend="small">㆑</hi>載。薔薇露。阿片。蘆會</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">之類。皆非<hi rend="small">㆔</hi>洋人所<hi rend="small">㆓</hi>初發明<hi rend="small">㆒</hi>也。</ab>
+<ab xml:id="c017R02" type="column" n="R02">蒙汗<hi rend="small">蒙汗字。共見<hi rend="small">㆓</hi>本草綱目泉水條。七修類稿。水滸傳｜等書<hi rend="small">㆒</hi>。其義未<hi rend="small">㆑</hi>審。山田圖南云。蒙汗隱語。以<hi rend="small">㆓</hi>其害<hi rend="small">㆒</hi><hi rend="small">㆑</hi>人</hi></ab>
+<ab xml:id="c017R03" type="column" n="R03"><hi rend="small">不<hi rend="small">㆔</hi>直指<hi rend="small">㆓</hi>其名<hi rend="small">㆒</hi>也。説見<hi rend="small">㆓</hi>｜敗鼓録中<hi rend="small">㆒</hi>。宜<hi rend="small">㆓</hi>參閲<hi rend="small">㆒</hi>。</hi></ab>
+<ab xml:id="c017R04" type="column" n="R04">莨菪。阿片。曼陀羅花。番木鼈。雙鸞菊之類。皆令<hi rend="small">㆓</hi>人麻醉<hi rend="small">㆒</hi>。収<hi rend="small">㆓</hi>斂血</ab>
+<ab xml:id="c017R05" type="column" n="R05">脈<hi rend="small">㆒</hi>。奪<hi rend="small">㆓</hi>其神機<hi rend="small">㆒</hi>。故心神錯亂。瞳孔豁大。煩渇引飲。不<hi rend="small">㆑</hi>知<hi rend="small">㆓</hi>人事<hi rend="small">㆒</hi>。若多</ab>
+<ab xml:id="c017R06" type="column" n="R06"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017R07" type="column" n="R07">傳云。疾發<hi rend="small">㆓</hi>結於内<hi rend="small">㆒</hi>。鍼藥所<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>及者。令<hi rend="small">㆔</hi>先以<hi rend="small">㆑</hi>酒服<hi rend="small">㆓</hi>麻沸散<hi rend="small">㆒</hi>。既無</ab>
+<ab xml:id="c017R08" type="column" n="R08"><hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>覺。因刳<hi rend="small">㆓</hi>破腹背<hi rend="small">㆒</hi>。抽<hi rend="small">㆓</hi>割積聚<hi rend="small">㆒</hi>。若在<hi rend="small">㆓</hi>腸胃<hi rend="small">㆒</hi>則斷截湔洗。除<hi rend="small">㆓</hi>去疾穢<hi rend="small">㆒</hi></ab>
+<ab xml:id="c017R09" type="column" n="R09"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017R10" type="column" n="R10"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017L01" type="column" n="L01"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017L02" type="column" n="L02"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017L03" type="column" n="L03">二寸二日。三寸三日<hi rend="small">㆒</hi>。紀曉嵐云閩女飲<hi rend="small">㆓</hi>茉利<hi rend="small">㆒</hi>佯死。與<hi rend="small">㆓</hi>私夫<hi rend="small">㆒</hi>共逃</ab>
+<ab xml:id="c017L04" type="column" n="L04">此茉利亦可<hi rend="small">㆓</hi>以醉<hi rend="small">㆒</hi><hi rend="small">㆑</hi>人<hi rend="small">㆒</hi>。張介石資蒙醫經云。蒙汗一名<hi rend="small">㆓</hi>鐵布衫<hi rend="small">㆒</hi>。少</ab>
+<ab xml:id="c017L05" type="column" n="L05"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017L06" type="column" n="L06"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017L07" type="column" n="L07"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017L08" type="column" n="L08"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c017L09" type="column" n="L09">物<hi rend="small">㆒</hi>。然後以<hi rend="small">㆓</hi>神膏異藥<hi rend="small">㆒</hi>。縫<hi rend="small">㆓</hi>其破處<hi rend="small">㆒</hi>。後以<hi rend="small">㆓</hi>膏藥<hi rend="small">㆒</hi>貼敷一晝夜。即全好。</ab>
+<ab xml:id="c017L10" type="column" n="L10">徐以<hi rend="small">㆓</hi>解生湯藥<hi rend="small">㆒</hi>飲<hi rend="small">㆑</hi>之。夢初覺。而前症頓失矣<hi rend="small">㆒</hi>。資蒙醫經。石室秘</ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">録等所<hi rend="small">㆑</hi>載。蓋皆華佗遺法。可<hi rend="small">㆔</hi>以備<hi rend="small">㆓</hi>參考<hi rend="small">㆒</hi>焉。今日醫道之闢。外科</ab>
+<ab xml:id="c018R02" type="column" n="R02">不<hi rend="small">㆓</hi>必用<hi rend="small">㆓</hi>麻藥<hi rend="small">㆒</hi>。游<hi rend="small">㆓</hi>刃于人身中<hi rend="small">㆒</hi>。恢恢有<hi rend="small">㆑</hi>餘。後生可<hi rend="small">㆑</hi>畏。於<hi rend="small">㆑</hi>是乎信。</ab>
+<ab xml:id="c018R03" type="column" n="R03">附</ab>
+<ab xml:id="c018R04" type="column" n="R04">紀州華岡氏療<hi rend="small">㆓</hi>乳品。結毒。淋漏便毒。附骨疽。及跌損脱臼<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c018R05" type="column" n="R05">製<hi rend="small">㆓</hi>麻藥<hi rend="small">㆒</hi>飲<hi rend="small">㆑</hi>之。候<hi rend="small">㆓</hi>其醉<hi rend="small">㆒</hi>。割<hi rend="small">㆑</hi>肉刮<hi rend="small">㆑</hi>骨。刳<hi rend="small">㆑</hi>膜斷<hi rend="small">㆑</hi>筋。凡係<hi rend="small">㆓</hi>重患篤癃<hi rend="small">㆒</hi></ab>
+<ab xml:id="c018R06" type="column" n="R06">者。一切用<hi rend="small">㆑</hi>之。余嘗親<hi rend="small">㆓</hi>炙其門<hi rend="small">㆒</hi>。屢得<hi rend="small">㆑</hi>驗<hi rend="small">㆓</hi>其術<hi rend="small">㆒</hi>。因録<hi rend="small">㆓</hi>其方<hi rend="small">㆒</hi></ab>
+<ab xml:id="c018R07" type="column" n="R07"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c018R08" type="column" n="R08"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c018R09" type="column" n="R09"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c018R10" type="column" n="R10"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c018L01" type="column" n="L01"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c018L02" type="column" n="L02"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c018L03" type="column" n="L03"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c018L04" type="column" n="L04">起泡</ab>
+<ab xml:id="c018L05" type="column" n="L05">外<hi rend="small">㆓</hi>敷<hi rend="small">フ｜<unclear>キヲス</unclear></hi>斑蝥<hi rend="small">㆒</hi>。抜<hi rend="small">㆑</hi>毒去<hi rend="small">㆑</hi>痛。呼<hi rend="small">㆑</hi>膿除<hi rend="small">㆑</hi>腐。凡病之毒聚。血結而為<hi rend="small">㆑</hi>患。如<hi rend="small">㆓</hi>痛</ab>
+<ab xml:id="c018L06" type="column" n="L06">風。徽毒。跌撲。閃肭<hi rend="small">㆒</hi>。一切疾血凝滯者。皆宜<hi rend="small">㆑</hi>之。蓋疾之在<hi rend="small">㆓</hi>藏府經</ab>
+<ab xml:id="c018L07" type="column" n="L07">絡<hi rend="small">㆒</hi>者。服<hi rend="small">㆑</hi>藥可<hi rend="small">㆓</hi>以驅<hi rend="small">㆒</hi><hi rend="small">㆑</hi>之。其在<hi rend="small">㆓</hi>皮膚筋骨之間<hi rend="small">㆒</hi>。或提而出<hi rend="small">㆑</hi>之。或攻而</ab>
+<ab xml:id="c018L08" type="column" n="L08">散<hi rend="small">㆑</hi>之。起泡於<hi rend="small">㆑</hi>是乎為<hi rend="small">㆑</hi>功。外臺。治<hi rend="small">㆓</hi>疔腫方<hi rend="small">㆒</hi>。班猫二枚。捻破。以<hi rend="small">㆑</hi>針劃<hi rend="small">㆓</hi></ab>
+<ab xml:id="c018L09" type="column" n="L09">瘡上<hi rend="small">㆒</hi>。作<hi rend="small">㆓</hi>米字<hi rend="small">㆒</hi>封<hi rend="small">㆑</hi>之。即根乃出<hi rend="small">㆒</hi>。又治<hi rend="small">㆓</hi>乾癬<hi rend="small">㆒</hi>。積年生<hi rend="small">㆑</hi>痂。搔<hi rend="small">㆑</hi>之黄水出。</ab>
+<ab xml:id="c018L10" type="column" n="L10">毎逢<hi rend="small">㆓</hi>陰雨<hi rend="small">㆒</hi>即痒。用<hi rend="small">㆓</hi>班猫半両<hi rend="small">㆒</hi>。微炒為<hi rend="small">㆑</hi>末。蜜調傅<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。聖濟。大風面</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">上。有<hi rend="small">㆓</hi>紫<unclear>痞瘤</unclear><hi rend="small">㆒</hi>未<hi rend="small">㆑</hi>消。用<hi rend="small">㆓</hi>乾班猫末<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>生油<hi rend="small">㆒</hi>調傅。約半日。<unclear>痞瘤</unclear>脹起<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c019R02" type="column" n="R02">以<hi rend="small">㆓</hi>軟帛<hi rend="small">㆒</hi>拭去<hi rend="small">㆑</hi>藥。以<hi rend="small">㆓</hi>棘鍼<hi rend="small">㆒</hi>挑破。令<hi rend="small">㆓</hi><hi rend="small">㆑</hi>水出<hi rend="small">㆒</hi>。乾不<hi rend="small">㆑</hi>得<hi rend="small">㆑</hi>剥<hi rend="small">㆓</hi>其瘡皮<hi rend="small">㆒</hi>。及不<hi rend="small">㆑</hi>可<hi rend="small">㆔</hi></ab>
+<ab xml:id="c019R03" type="column" n="R03">以<hi rend="small">㆑</hi>藥近<hi rend="small">㆓</hi>口眼<hi rend="small">㆒</hi>。永類鈐方。治<hi rend="small">㆓</hi>癬瘡<hi rend="small">㆒</hi>。用<hi rend="small">㆓</hi>班蝥七箇<hi rend="small">㆒</hi>。醋浸露一夜掠<hi rend="small">㆑</hi>之。</ab>
+<ab xml:id="c019R04" type="column" n="R04">又謂<hi rend="small">㆓</hi>之天灸<hi rend="small">㆒</hi>。王執中資生經。旱蓮草。搥爛。男左女右。置<hi rend="small">㆓</hi>寸口上<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c019R05" type="column" n="R05">以<hi rend="small">㆓</hi>古文錢<hi rend="small">㆒</hi>壓定。帛繫住。良久起<hi rend="small">㆓</hi>小泡<hi rend="small">㆒</hi>。謂<hi rend="small">㆓</hi>之天灸<hi rend="small">㆒</hi>。其瘧即止。俞弁</ab>
+<ab xml:id="c019R06" type="column" n="R06">醫説云。石龍芮。俗名<hi rend="small">㆓</hi>猫跡草<hi rend="small">㆒</hi>。葉毛而尖。取<hi rend="small">㆑</hi>葉揉<hi rend="small">㆓</hi>臂上<hi rend="small">㆒</hi>成<hi rend="small">㆑</hi>泡。謂<hi rend="small">㆓</hi>之</ab>
+<ab xml:id="c019R07" type="column" n="R07">天灸<hi rend="small">㆒</hi>。治<hi rend="small">㆓</hi>久瘧<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>愈<hi rend="small">㆒</hi>。本草綱目。毛茛草條。李時珍云。山人截<hi rend="small">㆑</hi>瘧。采<hi rend="small">㆓</hi></ab>
+<ab xml:id="c019R08" type="column" n="R08">茛葉<hi rend="small">㆒</hi>按<hi rend="small">㆓</hi>貼寸口<hi rend="small">㆒</hi>。一夜作<hi rend="small">㆑</hi>泡。如<hi rend="small">㆓</hi>火燎<hi rend="small">㆒</hi>。故呼為<hi rend="small">㆓</hi>天灸自灸<hi rend="small">㆒</hi>。其他尚有<hi rend="small">㆓</hi></ab>
+<ab xml:id="c019R09" type="column" n="R09">數方<hi rend="small">㆒</hi>。漢醫則審<hi rend="small">㆓</hi>内傷外感之別<hi rend="small">㆒</hi>而施<hi rend="small">㆑</hi>之。蕃醫則槩用<hi rend="small">㆑</hi>之。雖<hi rend="small">㆑</hi>有<hi rend="small">㆑</hi>不</ab>
+<ab xml:id="c019R10" type="column" n="R10"><hi rend="small">㆑</hi>過者寡矣。</ab>
+<ab xml:id="c019L01" type="column" n="L01">附</ab>
+<ab xml:id="c019L02" type="column" n="L02">製<hi rend="small">㆓</hi>斑蝥膏<hi rend="small">㆒</hi>法。</ab>
+<ab xml:id="c019L03" type="column" n="L03">斑蝥<hi rend="small">為<hi rend="small">㆑</hi>末｜六匁</hi>黄蠟<hi rend="small">九匁</hi>猪脂<hi rend="small">三匁</hi></ab>
+<ab xml:id="c019L04" type="column" n="L04">先煮<hi rend="small">㆓</hi>蠟脂二味<hi rend="small">㆒</hi>。令<hi rend="small">㆓</hi>消化<hi rend="small">㆒</hi>。離<hi rend="small">㆑</hi>火。入<hi rend="small">㆓</hi>班蝥末<hi rend="small">㆒</hi>。攪令<hi rend="small">㆓</hi>凝結<hi rend="small">㆒</hi>。或攤<hi rend="small">㆓</hi>於</ab>
+<ab xml:id="c019L05" type="column" n="L05">布<hi rend="small">㆒</hi>。或攤<hi rend="small">㆓</hi>於紙<hi rend="small">㆒</hi>貼<hi rend="small">㆓</hi>患所<hi rend="small">㆒</hi>蓋以<hi rend="small">㆓</hi>堅膏<hi rend="small">㆒</hi>。令<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>動。貼後一夜起<hi rend="small">㆑</hi>泡。以</ab>
+<ab xml:id="c019L06" type="column" n="L06"><hi rend="small">㆑</hi>鍼出<hi rend="small">㆑</hi>水。其毒淺者。宜<hi rend="small">㆓</hi>薄而日換<hi rend="small">㆒</hi>。毒深者。宜<hi rend="small">㆓</hi>厚而久貼<hi rend="small">㆒</hi>。若病</ab>
+<ab xml:id="c019L07" type="column" n="L07">已愈。欲<hi rend="small">㆑</hi>令<hi rend="small">㆑</hi>生<hi rend="small">㆑</hi>皮。換<hi rend="small">㆓</hi>貼黄蠟膏<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c019L08" type="column" n="L08">喞筒</ab>
+<ab xml:id="c019L09" type="column" n="L09">蕃醫所<hi rend="small">㆑</hi>為。灌腸術者。即仲景導屎之法也。凡不<hi rend="small">㆑</hi>論<hi rend="small">㆓</hi>何病<hi rend="small">㆒</hi>。腸内閉</ab>
+<ab xml:id="c019L10" type="column" n="L10">塞。污物不<hi rend="small">㆑</hi>下者。宜<hi rend="small">㆓</hi>導而出<hi rend="small">㆒</hi><hi rend="small">㆑</hi>之。蜜導。土瓜根。猪膽汁。皆能潤<hi rend="small">㆑</hi>竅滋</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01"><hi rend="small">㆑</hi>燥。從<hi rend="small">㆓</hi>其便<hi rend="small">㆒</hi>用<hi rend="small">㆑</hi>之可也。肘後方。治<hi rend="small">㆓</hi>大便不通<hi rend="small">㆒</hi>。採<hi rend="small">㆓</hi>土瓜根搗汁<hi rend="small">㆒</hi>。用<hi rend="small">㆑</hi>筒</ab>
+<ab xml:id="c020R02" type="column" n="R02">吹<hi rend="small">㆓</hi>入肛門内<hi rend="small">㆒</hi>。北齊道興治<hi rend="small">㆑</hi>疾方。用<hi rend="small">㆓</hi>猪膽汁<hi rend="small">㆒</hi>。導以<hi rend="small">㆓</hi>葦管<hi rend="small">㆒</hi>。聖濟。以<hi rend="small">㆓</hi>生</ab>
+<ab xml:id="c020R03" type="column" n="R03">瓜根搗汁少許<hi rend="small">㆒</hi>。水解<hi rend="small">㆑</hi>之。竹筒傾<hi rend="small">㆓</hi>内下部<hi rend="small">㆒</hi>。即通<hi rend="small">㆒</hi>。十便良方。療<hi rend="small">㆓</hi>大便</ab>
+<ab xml:id="c020R04" type="column" n="R04">秘塞不通<hi rend="small">㆒</hi>用<hi rend="small">㆓</hi>猪膽<hi rend="small">㆒</hi>。以<hi rend="small">㆑</hi>筒灌三合許。令<hi rend="small">㆓</hi>深入<hi rend="small">㆒</hi>即出矣。不<hi rend="small">㆑</hi>盡須更更</ab>
+<ab xml:id="c020R05" type="column" n="R05">灌<hi rend="small">㆒</hi>醫學正傳。小兒大便不<hi rend="small">㆑</hi>通。含<hi rend="small">㆓</hi>香油<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>小竹筒<hi rend="small">㆒</hi>。擠<hi rend="small">セイ｜<unclear>ヲシイル</unclear></hi>入<hi rend="small">㆓</hi>肛門<hi rend="small">㆒</hi>。以<hi rend="small">㆑</hi>油</ab>
+<ab xml:id="c020R06" type="column" n="R06">吹入。過半時許。下<hi rend="small">㆓</hi>黑糞<hi rend="small">㆒</hi>。袁枚云。田田病不<hi rend="small">㆑</hi>飲<hi rend="small">㆑</hi>藥。有<hi rend="small">㆓</hi>老田田能<hi rend="small">㆑</hi>醫</ab>
+<ab xml:id="c020R07" type="column" n="R07">者。敷<hi rend="small">㆑</hi>藥一桶<hi rend="small">㆒</hi>。令<hi rend="small">㆓</hi>病者覆<hi rend="small">㆑</hi>身卧<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>竹筒<hi rend="small">㆒</hi>挿<hi rend="small">㆓</hi>入穀道中<hi rend="small">㆒</hi>。將<hi rend="small">㆓</hi>藥水<hi rend="small">㆒</hi>乘<hi rend="small">㆑</hi>熱</ab>
+<ab xml:id="c020R08" type="column" n="R08">灌入。用<hi rend="small">㆓</hi>大氣力<hi rend="small">㆒</hi>吹<hi rend="small">㆑</hi>之。少頃腹中汨汨有<hi rend="small">㆑</hi>聲。抜<hi rend="small">㆓</hi>出竹筒<hi rend="small">㆒</hi>。一瀉而病</ab>
+<ab xml:id="c020R09" type="column" n="R09">愈矣<hi rend="small">㆒</hi>。是則過<hi rend="small">㆓</hi>于太快<hi rend="small">㆒</hi>矣。</ab>
+<ab xml:id="c020R10" type="column" n="R10">導尿</ab>
+<ab xml:id="c020L01" type="column" n="L01">導尿亦拯<hi rend="small">㆑</hi>急之一策。千金方。凡尿不<hi rend="small">㆑</hi>在<hi rend="small">㆓</hi>胞中<hi rend="small">㆒</hi>。為<hi rend="small">㆓</hi>胞屈辟<hi rend="small">㆒</hi>。津液不</ab>
+<ab xml:id="c020L02" type="column" n="L02"><hi rend="small">㆑</hi>通。以<hi rend="small">㆓</hi>蔥葉尖頭<hi rend="small">㆒</hi>。内<hi rend="small">㆓</hi>陰莖孔中<hi rend="small">㆒</hi>。深三寸。微用<hi rend="small">㆑</hi>口吹<hi rend="small">㆑</hi>之。胞脹津液大</ab>
+<ab xml:id="c020L03" type="column" n="L03">通即愈<hi rend="small">㆒</hi>。外臺引<hi rend="small">㆓</hi>救急方<hi rend="small">㆒</hi>。主<hi rend="small">㆓</hi>小便不通<hi rend="small">㆒</hi>。其方取<hi rend="small">㆓</hi>印成塩七顆<hi rend="small">㆒</hi>。擣篩</ab>
+<ab xml:id="c020L04" type="column" n="L04">作<hi rend="small">㆑</hi>末。用<hi rend="small">㆓</hi>青蔥葉尖<hi rend="small">㆒</hi>。盛<hi rend="small">㆓</hi>塩末<hi rend="small">㆒</hi>。開<hi rend="small">㆓</hi>便孔<hi rend="small">㆒</hi>。内<hi rend="small">㆓</hi>葉小頭於中<hi rend="small">㆒</hi>吹<hi rend="small">㆑</hi>之。令<hi rend="small">㆓</hi>塩末</ab>
+<ab xml:id="c020L05" type="column" n="L05">入<hi rend="small">㆒</hi><hi rend="small">㆑</hi>孔即通<hi rend="small">㆒</hi>。衛生寶鑑。一妓轉脬。小便不<hi rend="small">㆑</hi>通。腹脹如<hi rend="small">㆑</hi>鼓。數月垂<hi rend="small">㆑</hi>死</ab>
+<ab xml:id="c020L06" type="column" n="L06">一醫用<hi rend="small">㆓</hi>猪脬<hi rend="small">㆒</hi>吹脹以<hi rend="small">㆓</hi>翎管<hi rend="small">㆒</hi>安<hi rend="small">㆑</hi>上。挿<hi rend="small">㆓</hi>入陰孔<hi rend="small">㆒</hi>。捻<hi rend="small">㆑</hi>脬氣吹入。即大尿</ab>
+<ab xml:id="c020L07" type="column" n="L07">而愈<hi rend="small">㆒</hi>。則胞之法。蓋胚<hi rend="small">㆓</hi>胎于此<hi rend="small">㆒</hi>。蕃人倣<hi rend="small">㆑</hi>漢。製<hi rend="small">㆓</hi>其器<hi rend="small">㆒</hi>耳。</ab>
+<ab xml:id="c020L08" type="column" n="L08">塗藥</ab>
+<ab xml:id="c020L09" type="column" n="L09">塗藥。昉見<hi rend="small">㆓</hi>于靈樞經筋篇<hi rend="small">㆒</hi>曰。有<hi rend="small">㆑</hi>熱則筋弛。縱緩不<hi rend="small">㆑</hi>勝<hi rend="small">㆑</hi>收。故僻。治</ab>
+<ab xml:id="c020L10" type="column" n="L10"><hi rend="small">㆑</hi>之以<hi rend="small">㆓</hi>馬膏<hi rend="small">㆒</hi>。膏<hi rend="small">㆓</hi>其急者<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>白酒<hi rend="small">㆒</hi>和<hi rend="small">㆑</hi>桂。以塗<hi rend="small">㆓</hi>其緩者<hi rend="small">㆒</hi>。又癰疽篇曰。發</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">於<hi rend="small">㆓</hi>腋下<hi rend="small">㆒</hi>。赤堅者。名曰<hi rend="small">㆓</hi>米疽<hi rend="small">㆒</hi>。治<hi rend="small">㆑</hi>之以<hi rend="small">㆓</hi>砭石<hi rend="small">㆒</hi>。欲<hi rend="small">㆓</hi>細而長<hi rend="small">㆒</hi>。疎砭<hi rend="small">㆑</hi>之。塗以<hi rend="small">㆓</hi></ab>
+<ab xml:id="c021R02" type="column" n="R02">豕膏<hi rend="small">㆒</hi>。六日已<hi rend="small">㆒</hi>。仲景方中有<hi rend="small">㆓</hi>温粉<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>摩散<hi rend="small">㆒</hi>。外臺。載<hi rend="small">㆘</hi>塗<hi rend="small">㆓</hi>臍下<hi rend="small">㆒</hi>通<hi rend="small">㆓</hi>溲便<hi rend="small">㆒</hi></ab>
+<ab xml:id="c021R03" type="column" n="R03">之方<hi rend="small">㆖</hi>。幼幼新書。塗<hi rend="small">㆓</hi>五心<hi rend="small">㆒</hi>。治<hi rend="small">㆓</hi>少小客忤<hi rend="small">㆒</hi>。聖惠方。塗<hi rend="small">㆓</hi>手心<hi rend="small">㆒</hi>以緩<hi rend="small">㆓</hi>筋急<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c021R04" type="column" n="R04">閻孝忠方。塗<hi rend="small">㆓</hi>足心<hi rend="small">㆒</hi>能引<hi rend="small">㆓</hi>上病<hi rend="small">㆒</hi>而下<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。又治<hi rend="small">㆓</hi>口瘡<hi rend="small">㆒</hi>。又治<hi rend="small">㆓</hi>赤眼<hi rend="small">㆒</hi>。治<hi rend="small">㆓</hi>鼻</ab>
+<ab xml:id="c021R05" type="column" n="R05">衂<hi rend="small">㆒</hi>。唐宋以降。外傅藥方。亦復不<hi rend="small">㆑</hi>尠。或直傅<hi rend="small">㆓</hi>患所<hi rend="small">㆒</hi>。或移<hi rend="small">㆑</hi>彼引<hi rend="small">㆑</hi>此。及</ab>
+<ab xml:id="c021R06" type="column" n="R06">夫吹<hi rend="small">㆑</hi>喉。點<hi rend="small">㆑</hi>眼。塗<hi rend="small">㆑</hi>顖。貼<hi rend="small">㆑</hi>臍。與<hi rend="small">㆓</hi>薫蒸洗熨等<hi rend="small">㆒</hi>。皆治<hi rend="small">㆑</hi>標之法也。不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>不</ab>
+<ab xml:id="c021R07" type="column" n="R07"><hi rend="small">㆑</hi>知。蕃醫以為。與<hi rend="small">㆓</hi>内服<hi rend="small">㆒</hi>同効。專用<hi rend="small">㆑</hi>之者非也。</ab>
+<ab xml:id="c021R08" type="column" n="R08">芥子膏</ab>
+<ab xml:id="c021R09" type="column" n="R09">蕃醫好擣<hi rend="small">㆓</hi>白芥子<hi rend="small">㆒</hi>為<hi rend="small">㆑</hi>泥。敷<hi rend="small">㆓</hi>腨腸及脚心<hi rend="small">㆒</hi>。施<hi rend="small">㆓</hi>之中風。霍亂發痢。暴</ab>
+<ab xml:id="c021R10" type="column" n="R10">瀉。痘瘡等<hi rend="small">㆒</hi>。其法見<hi rend="small">㆓</hi>于肘後方<hi rend="small">㆒</hi>。治<hi rend="small">㆓</hi>中風卒瘖不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>語<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>苦酒<hi rend="small">㆒</hi>煮<hi rend="small">㆓</hi>芥</ab>
+<ab xml:id="c021L01" type="column" n="L01">子<hi rend="small">㆒</hi>。薄<hi rend="small">㆑</hi>頸一周。以<hi rend="small">㆑</hi>衣包<hi rend="small">㆑</hi>之。一日一夕乃差<hi rend="small">㆒</hi>。又治<hi rend="small">㆓</hi>喉痺<hi rend="small">㆒</hi>。取<hi rend="small">㆓</hi>芥子<hi rend="small">㆒</hi>擣碎</ab>
+<ab xml:id="c021L02" type="column" n="L02">以<hi rend="small">㆓</hi>水及蜜<hi rend="small">㆒</hi>。和傳<hi rend="small">㆓</hi>喉下<hi rend="small">㆒</hi>。燥輒易<hi rend="small">㆒</hi>。中藏經。治<hi rend="small">㆓</hi>小兒妳癖<hi rend="small">㆒</hi>。白芥子不<hi rend="small">㆑</hi>以<hi rend="small">㆒</hi></ab>
+<ab xml:id="c021L03" type="column" n="L03">多少<hi rend="small">㆒</hi>。研成<hi rend="small">㆑</hi>膏。攤<hi rend="small">㆓</hi>紙花子上<hi rend="small">㆒</hi>。貼<hi rend="small">㆓</hi>疼硬處<hi rend="small">㆒</hi>。坐中効<hi rend="small">㆒</hi>。此由<hi rend="small">㆑</hi>外通<hi rend="small">㆑</hi>内。藉<hi rend="small">㆓</hi>于</ab>
+<ab xml:id="c021L04" type="column" n="L04">氣達<hi rend="small">㆒</hi>者。其功用。與<hi rend="small">㆓</hi>敷熨吊滑<hi rend="small">㆒</hi>。種種雜療<hi rend="small">㆒</hi>同。</ab>
+<ab xml:id="c021L05" type="column" n="L05">嚏藥</ab>
+<ab xml:id="c021L06" type="column" n="L06">搐<hi rend="small">㆑</hi>鼻取<hi rend="small">㆑</hi>嚏。以發<hi rend="small">㆓</hi>洩鬱邪<hi rend="small">㆒</hi>。開<hi rend="small">㆓</hi>達壅塞<hi rend="small">㆒</hi>。其法創見<hi rend="small">㆓</hi>于靈樞雜病篇<hi rend="small">㆒</hi>。云</ab>
+<ab xml:id="c021L07" type="column" n="L07">噦。以<hi rend="small">㆑</hi>草刺<hi rend="small">㆑</hi>鼻嚏嚏而已<hi rend="small">㆒</hi>。金匱。頭中寒濕。内<hi rend="small">㆓</hi>藥鼻中<hi rend="small">㆒</hi>。千金翼。及外</ab>
+<ab xml:id="c021L08" type="column" n="L08">臺。删繁方。搐<hi rend="small">㆑</hi>鼻并用<hi rend="small">㆓</hi>瓜蒂<hi rend="small">㆒</hi>。聖惠。治<hi rend="small">㆓</hi>風頭痛<hi rend="small">㆒</hi>。吹鼻散。用<hi rend="small">㆓</hi>瓜蒂麝香</ab>
+<ab xml:id="c021L09" type="column" n="L09">等五味<hi rend="small">㆒</hi>。先含<hi rend="small">㆑</hi>水滿<hi rend="small">㆑</hi>口。後搐藥半字。深入<hi rend="small">㆓</hi>鼻中<hi rend="small">㆒</hi>。又中風牙緊。不<hi rend="small">㆑</hi>能</ab>
+<ab xml:id="c021L10" type="column" n="L10"><hi rend="small">㆑</hi>下<hi rend="small">㆑</hi>藥。即<hi rend="small">㆓</hi>鼻中<hi rend="small">㆒</hi>灌<hi rend="small">㆑</hi>之。又治<hi rend="small">㆓</hi>眼睛如<hi rend="small">㆓</hi>針刺<hi rend="small">㆒</hi>疼痛<hi rend="small">㆒</hi>。聖濟。以治<hi rend="small">㆓</hi>少兒天<unclear>瘹</unclear></ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">幼幼新書。治<hi rend="small">㆓</hi>少兒急慢驚風<hi rend="small">㆒</hi>。易簡方卒中口禁。用<hi rend="small">㆓</hi>細辛皂角各</ab>
+<ab xml:id="c022R02" type="column" n="R02">少許<hi rend="small">㆒</hi>。或只用<hi rend="small">㆓</hi>半夏<hi rend="small">㆒</hi>為<hi rend="small">㆑</hi>末。以<hi rend="small">㆓</hi>蘆管<hi rend="small">㆒</hi>入<hi rend="small">㆓</hi>鼻中<hi rend="small">㆒</hi>候<hi rend="small">㆓</hi>噴嚏<hi rend="small">㆒</hi>。其人少蘇<hi rend="small">㆒</hi>。蘭室</ab>
+<ab xml:id="c022R03" type="column" n="R03">秘藏。以治<hi rend="small">㆓</hi>内外障眼<hi rend="small">㆒</hi>。張從政曰。如<hi rend="small">㆓</hi>引涎漉涎。嚏氣追涙<hi rend="small">㆒</hi>。凡上行</ab>
+<ab xml:id="c022R04" type="column" n="R04">者。皆吐法也。翟玉華曰其升<hi rend="small">㆑</hi>之。舉<hi rend="small">㆑</hi>之。提<hi rend="small">㆑</hi>之。皆吐之意也。</ab>
+<ab xml:id="c022R05" type="column" n="R05">齅烟</ab>
+<ab xml:id="c022R06" type="column" n="R06">藥氣藉<hi rend="small">㆓</hi>火氣<hi rend="small">㆒</hi>。從<hi rend="small">㆓</hi>鼻孔<hi rend="small">㆒</hi>。而直達<hi rend="small">㆓</hi>肺腑<hi rend="small">㆒</hi>。通<hi rend="small">㆑</hi>經貫<hi rend="small">㆑</hi>絡。透<hi rend="small">㆓</hi>徹週身<hi rend="small">㆒</hi>。卒病沉</ab>
+<ab xml:id="c022R07" type="column" n="R07">痾。從<hi rend="small">㆑</hi>症用<hi rend="small">㆑</hi>之。以助<hi rend="small">㆓</hi>服藥之所<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>及<hi rend="small">㆒</hi>。是薫烟之用也。但用<hi rend="small">㆓</hi>之於上</ab>
+<ab xml:id="c022R08" type="column" n="R08">部<hi rend="small">㆒</hi>。最為<hi rend="small">㆑</hi>有<hi rend="small">㆑</hi>效焉。千金療<hi rend="small">㆑</hi>欬熏法。細熟艾薄布<hi rend="small">㆓</hi>紙上<hi rend="small">㆒</hi>。廣四寸。後</ab>
+<ab xml:id="c022R09" type="column" n="R09">以<hi rend="small">㆓</hi>硫黄末<hi rend="small">㆒</hi>。薄布<hi rend="small">㆓</hi>艾上<hi rend="small">㆒</hi>。務令<hi rend="small">㆓</hi>調勻<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>荻一枚<hi rend="small">㆒</hi>如<hi rend="small">㆓</hi>紙長<hi rend="small">㆒</hi>卷<hi rend="small">㆑</hi>之。作<hi rend="small">㆓</hi>十枚<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c022R10" type="column" n="R10">先以<hi rend="small">㆑</hi>火燒<hi rend="small">㆓</hi>纏下<hi rend="small">㆒</hi>。去<hi rend="small">㆑</hi>荻。其烟從<hi rend="small">㆓</hi>孔中<hi rend="small">㆒</hi>出。口吸取<hi rend="small">㆑</hi>烟。嚥<hi rend="small">㆑</hi>之取<hi rend="small">㆑</hi>吐止<hi rend="small">㆒</hi>。外</ab>
+<ab xml:id="c022L01" type="column" n="L01">臺。引<hi rend="small">㆓</hi>古今録驗<hi rend="small">㆒</hi>。療<hi rend="small">㆑</hi>欬飲烟法。鍾乳。白石英。人參。丹參。雄黄。烏羊</ab>
+<ab xml:id="c022L02" type="column" n="L02">腎脂淨紙右八味。各擣篩為<hi rend="small">㆑</hi>末。以<hi rend="small">㆓</hi>水銀<hi rend="small">㆒</hi>投<hi rend="small">㆓</hi>藥裏<hi rend="small">㆒</hi>。細研使<hi rend="small">㆑</hi>入<hi rend="small">㆓</hi>諸藥<hi rend="small">㆒</hi></ab>
+<ab xml:id="c022L03" type="column" n="L03">羊脂熬取。置<hi rend="small">㆓</hi>紙中<hi rend="small">㆒</hi>。令<hi rend="small">㆓</hi>均平<hi rend="small">㆒</hi>。使<hi rend="small">㆔</hi>厚一分<hi rend="small">㆒</hi>。散<hi rend="small">㆑</hi>藥令<hi rend="small">㆓</hi>周遍<hi rend="small">㆒</hi>。剪紙一張。作<hi rend="small">㆓</hi></ab>
+<ab xml:id="c022L04" type="column" n="L04">三分<hi rend="small">㆒</hi>。二法。皆以<hi rend="small">㆑</hi>口吸<hi rend="small">㆓</hi>其氣<hi rend="small">㆒</hi>。猶<hi rend="small">㆔</hi>今喫<hi rend="small">㆓</hi>烟草<hi rend="small">㆒</hi>也。御藥院方龍香散。治<hi rend="small">㆓</hi></ab>
+<ab xml:id="c022L05" type="column" n="L05">偏正頭痛<hi rend="small">㆒</hi>。用<hi rend="small">㆓</hi>地龍乳香<hi rend="small">㆒</hi>。細末摻<hi rend="small">㆓</hi>紙上<hi rend="small">㆒</hi>。作<hi rend="small">㆓</hi>紙捻子<hi rend="small">㆒</hi>。燒令<hi rend="small">㆓</hi>聞<hi rend="small">㆓</hi>烟氣<hi rend="small">㆒</hi>。澹</ab>
+<ab xml:id="c022L06" type="column" n="L06">寮方。徐介翁薫<hi rend="small">㆓</hi>頭風<hi rend="small">㆒</hi>方。於<hi rend="small">㆓</hi>上方<hi rend="small">㆒</hi>加<hi rend="small">㆓</hi>指甲<hi rend="small">㆒</hi>。毎<hi rend="small">㆑</hi>用一捻<hi rend="small">㆒</hi>。向<hi rend="small">㆓</hi>香爐内<hi rend="small">㆒</hi>慢</ab>
+<ab xml:id="c022L07" type="column" n="L07">火燒<hi rend="small">㆑</hi>之。却以<hi rend="small">㆑</hi>紙卷<hi rend="small">㆑</hi>筒。如<hi rend="small">㆓</hi>牛角状<hi rend="small">㆒</hi>。尖小留<hi rend="small">㆓</hi>一孔<hi rend="small">㆒</hi>。以<hi rend="small">㆑</hi>鼻承<hi rend="small">㆑</hi>之。熏時</ab>
+<ab xml:id="c022L08" type="column" n="L08">須含<hi rend="small">㆓</hi>温水<hi rend="small">㆒</hi>。令<hi rend="small">㆑</hi>滿<hi rend="small">㆑</hi>口<hi rend="small">㆒</hi>。此法通用<hi rend="small">㆑</hi>之。産經。治<hi rend="small">㆓</hi>盤腸産<hi rend="small">㆒</hi>用<hi rend="small">㆓</hi>薫法<hi rend="small">㆒</hi>。外科正</ab>
+<ab xml:id="c022L09" type="column" n="L09">宗。治<hi rend="small">㆓</hi>結毒爛壞<hi rend="small">㆒</hi>。用<hi rend="small">㆓</hi>祁陽炭。面粉銀朱<hi rend="small">㆒</hi>。為<hi rend="small">㆓</hi>薫法<hi rend="small">㆒</hi>。本草綱目。治<hi rend="small">㆓</hi>中風</ab>
+<ab xml:id="c022L10" type="column" n="L10">痰厥。氣厥。中惡喉痺。一切急病。咽喉不通<hi rend="small">㆒</hi>。牙關緊閉。用<hi rend="small">㆓</hi>巴豆薫</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">法<hi rend="small">㆒</hi>。其法爛<hi rend="small">㆓</hi>巴豆<hi rend="small">㆒</hi>。綿包壓取<hi rend="small">㆑</hi>油。作<hi rend="small">㆑</hi>撚。點<hi rend="small">㆑</hi>燈吹滅。薫<hi rend="small">㆓</hi>鼻中<hi rend="small">㆒</hi>。或用<hi rend="small">㆓</hi>熱烟<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c023R02" type="column" n="R02">刺<hi rend="small">㆓</hi>入喉内<hi rend="small">㆒</hi>。即時出<hi rend="small">㆑</hi>涎或惡血。便甦。</ab>
+<ab xml:id="c023R03" type="column" n="R03">附</ab>
+<ab xml:id="c023R04" type="column" n="R04">清神香家法　治<hi rend="small">㆓</hi>瘡毒頭痛。及咽喉破爛。瘰癧眼疾。服藥無</ab>
+<ab xml:id="c023R05" type="column" n="R05">効者<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c023R06" type="column" n="R06">辰砂<hi rend="small">一錢</hi>沈香<hi rend="small">三錢</hi>百草霜<hi rend="small">三錢</hi></ab>
+<ab xml:id="c023R07" type="column" n="R07">右三味。和匀。分為<hi rend="small">㆓</hi>七貼<hi rend="small">㆒</hi>。剪<hi rend="small">㆑</hi>紙幅一寸長八寸。寫<hi rend="small">㆓</hi>藥末<hi rend="small">㆒</hi>。捻為<hi rend="small">㆓</hi></ab>
+<ab xml:id="c023R08" type="column" n="R08">七條子<hi rend="small">㆒</hi>。樹<hi rend="small">㆓</hi>之香爐中<hi rend="small">㆒</hi>。點<hi rend="small">㆓</hi>火條頭<hi rend="small">㆒</hi>。卷<hi rend="small">㆑</hi>紙作<hi rend="small">㆑</hi>筒。如<hi rend="small">㆓</hi>笛状<hi rend="small">㆒</hi>以覆<hi rend="small">㆑</hi>之。</ab>
+<ab xml:id="c023R09" type="column" n="R09">令<hi rend="small">㆓</hi>烟不<hi rend="small">㆒</hi><hi rend="small">㆑</hi>散。其尖上穿<hi rend="small">㆓</hi>一小孔<hi rend="small">㆒</hi>。患者含<hi rend="small">㆓</hi>冷水<hi rend="small">㆒</hi>。就<hi rend="small">㆑</hi>孔嗅<hi rend="small">㆑</hi>之。全<hi rend="small">㆓</hi>七</ab>
+<ab xml:id="c023R10" type="column" n="R10">日<hi rend="small">㆒</hi>而止。</ab>
+<ab xml:id="c023L01" type="column" n="L01">聖烟筒<hi rend="small">家方</hi>此方不<hi rend="small">㆔</hi>止<hi rend="small">シ</hi>療<hi rend="small">㆓</hi>徽毒沉深。兼治<hi rend="small">㆓</hi>中風偏枯。水腫</ab>
+<ab xml:id="c023L02" type="column" n="L02">鼓脹。喘噎癲癇等<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c023L03" type="column" n="L03">鉛丹<hi rend="small">二錢</hi>水銀<hi rend="small">二錢</hi>朱砂<hi rend="small">一錢</hi>沈香<hi rend="small">二錢</hi>白檀<hi rend="small">一錢</hi></ab>
+<ab xml:id="c023L04" type="column" n="L04">金箔<hi rend="small">五片</hi></ab>
+<ab xml:id="c023L05" type="column" n="L05">右六味。先以<hi rend="small">㆓</hi>鉛丹<hi rend="small">㆒</hi>盛<hi rend="small">㆓</hi>土盞<hi rend="small">㆒</hi>。上<hi rend="small">㆑</hi>火鎔化。内<hi rend="small">㆓</hi>水銀<hi rend="small">㆒</hi>。拌令<hi rend="small">㆓</hi>相得<hi rend="small">㆒</hi>。傾<hi rend="small">㆓</hi></ab>
+<ab xml:id="c023L06" type="column" n="L06">注紙上<hi rend="small">㆒</hi>。研候如<hi rend="small">㆑</hi>泥。入<hi rend="small">㆓</hi>朱砂沈香白檀金箔等末<hi rend="small">㆒</hi>。和調。齅法</ab>
+<ab xml:id="c023L07" type="column" n="L07">同<hi rend="small">㆑</hi>上。</ab>
+<ab xml:id="c023L08" type="column" n="L08"><unclear>筩</unclear>鍼</ab>
+<ab xml:id="c023L09" type="column" n="L09">靈樞四時氣篇曰。徒痰。先取<hi rend="small">㆓</hi>環谷下三寸<hi rend="small">㆒</hi>。<hi rend="small">案。環谷不<hi rend="small">㆑</hi>知<hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>指。馬｜蒔曰。各經無<hi rend="small">㆓</hi>環谷穴<hi rend="small">㆒</hi>。</hi></ab>
+<ab xml:id="c023L10" type="column" n="L10"><hi rend="small">止足少陽膽經。有<hi rend="small">㆓</hi>環跳穴<hi rend="small">㆒</hi>。今日<hi rend="small">㆓</hi>三寸<hi rend="small">㆒</hi>。意風市穴。此説恐非。因<hi rend="small">㆑</hi>呂｜為<hi rend="small">㆑</hi>説耳。蓋環谷膀胱部位。今時療<hi rend="small">㆓</hi>鼓脹水腫<hi rend="small">㆒</hi>。刺<hi rend="small">㆓</hi><unclear>筩</unclear>針<hi rend="small">㆒</hi>而取<hi rend="small">㆑</hi>水往</hi></ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01"><hi rend="small">往得<hi rend="small">㆑</hi>驗。意與<hi rend="small">㆓</hi>｜刺<hi rend="small">㆓</hi>癃疝<hi rend="small">㆒</hi>同<hi rend="small">㆒</hi></hi>以<hi rend="small">㆓</hi>鈹針<hi rend="small">㆒</hi>針<hi rend="small">㆑</hi>之。已刺而<unclear>筩</unclear><hi rend="small">㆑</hi>之。而内<hi rend="small">㆑</hi>之。入而復<hi rend="small">㆑</hi>之。以盡<hi rend="small">㆓</hi></ab>
+<ab xml:id="c024R02" type="column" n="R02">其水<hi rend="small">㆒</hi>。必堅<hi rend="small">㆒</hi>。來緩則煩悗。來急則安静。間日刺<hi rend="small">㆑</hi>之。水盡乃止<hi rend="small">㆒</hi>。又官</ab>
+<ab xml:id="c024R03" type="column" n="R03">鍼篇曰。病水腫。不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>通<hi rend="small">㆓</hi>關節<hi rend="small">㆒</hi>者。取以<hi rend="small">㆓</hi>大鍼<hi rend="small">㆒</hi>。肘後方。皮膚水。腹内</ab>
+<ab xml:id="c024R04" type="column" n="R04">未<hi rend="small">㆑</hi>有者。服<hi rend="small">㆓</hi>諸發汗藥<hi rend="small">㆒</hi>。得<hi rend="small">㆑</hi>汗便差。然慎<hi rend="small">㆓</hi>風寒<hi rend="small">㆒</hi>為<hi rend="small">㆑</hi>急。若腹大下<hi rend="small">㆑</hi>之不</ab>
+<ab xml:id="c024R05" type="column" n="R05"><hi rend="small">㆑</hi>去。便針<hi rend="small">㆓</hi>臍下二寸<hi rend="small">㆒</hi>。入<hi rend="small">㆓</hi>數分<hi rend="small">㆒</hi>。令<hi rend="small">㆓</hi>水出<hi rend="small">㆒</hi>。孔合。須<hi rend="small">㆓</hi>腹減<hi rend="small">㆒</hi>乃止<hi rend="small">㆒</hi>。則<unclear>筩</unclear>針之</ab>
+<ab xml:id="c024R06" type="column" n="R06">法。不<hi rend="small">㆑</hi>昉<hi rend="small">㆓</hi>于洋人<hi rend="small">㆒</hi>矣。</ab>
+<ab xml:id="c024R07" type="column" n="R07">附</ab>
+<ab xml:id="c024R08" type="column" n="R08">按。療<hi rend="small">㆓</hi>水腫鼓脹<hi rend="small">㆒</hi>用<hi rend="small">㆓</hi><unclear>筩</unclear>鍼<hi rend="small">㆒</hi>刺<hi rend="small">㆑</hi>之出<hi rend="small">㆓</hi>于不<hi rend="small">㆑</hi>得<hi rend="small">㆑</hi>已之策<hi rend="small">㆒</hi>。可<hi rend="small">㆓</hi>或一為<hi rend="small">㆒</hi></ab>
+<ab xml:id="c024R09" type="column" n="R09"><hi rend="small">㆑</hi>之。屢<hi rend="small">㆑</hi>之則大命従殞矣。千金云。凡水病忌<hi rend="small">㆓</hi>腹上出<hi rend="small">㆒</hi><hi rend="small">㆑</hi>水。出<hi rend="small">㆑</hi>水</ab>
+<ab xml:id="c024R10" type="column" n="R10">者一月死。大忌<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。聖濟。引<hi rend="small">㆓</hi>徒郁子<hi rend="small">㆒</hi>云。華佗云。水病未<hi rend="small">㆑</hi>遇<hi rend="small">㆓</hi>良</ab>
+<ab xml:id="c024L01" type="column" n="L01">醫<hi rend="small">㆒</hi>。第一不<hi rend="small">㆑</hi>得<hi rend="small">㆓</hi>鍼灸<hi rend="small">㆒</hi>。言氣在<hi rend="small">㆓</hi>膜外<hi rend="small">㆒</hi>。已化為<hi rend="small">㆑</hi>水。水出即引<hi rend="small">㆓</hi>出腹</ab>
+<ab xml:id="c024L02" type="column" n="L02">中氣<hi rend="small">㆒</hi>。水盡則死<hi rend="small">㆒</hi>。醫説引<hi rend="small">㆓</hi>醫餘<hi rend="small">㆒</hi>云。病水人。水在<hi rend="small">㆓</hi>膜外<hi rend="small">㆒</hi>。切不可</ab>
+<ab xml:id="c024L03" type="column" n="L03"><hi rend="small">㆑</hi>針。針透<hi rend="small">㆑</hi>膜。初時稍愈。再來即不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>治<hi rend="small">㆒</hi>。神效名方云。大忌<hi rend="small">㆓</hi>脚</ab>
+<ab xml:id="c024L04" type="column" n="L04">膝上針刺出<hi rend="small">㆒</hi><hi rend="small">㆑</hi>水。取<hi rend="small">㆓</hi>一時之效<hi rend="small">㆒</hi>。後必死矣<hi rend="small">㆒</hi>。蓋此症固忌<hi rend="small">㆓</hi>針刺<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c024L05" type="column" n="L05">然百藥無<hi rend="small">㆑</hi>效。至<hi rend="small">㆓</hi>難<hi rend="small">㆓</hi>奈何<hi rend="small">㆒</hi>施<hi rend="small">㆑</hi>之。所<hi rend="small">㆑</hi>謂穿腹法是也。但其僥<hi rend="small">㆓</hi>倖</ab>
+<ab xml:id="c024L06" type="column" n="L06">萬一<hi rend="small">㆒</hi>。安可<hi rend="small">㆓</hi>惜而不<hi rend="small">㆒</hi><hi rend="small">㆑</hi>講耶。余嘗驗<hi rend="small">㆑</hi>之。水腫有<hi rend="small">㆓</hi>虚實之分<hi rend="small">㆒</hi>。全身</ab>
+<ab xml:id="c024L07" type="column" n="L07">洪腫。如<hi rend="small">㆓</hi>水泡<hi rend="small">㆒</hi>。如<hi rend="small">㆓</hi>霜瓜<hi rend="small">㆒</hi>。短氣喘鳴。氣息欲<hi rend="small">㆑</hi>絶。以<hi rend="small">㆑</hi>指壓<hi rend="small">㆑</hi>之。其痕</ab>
+<ab xml:id="c024L08" type="column" n="L08">隨<hi rend="small">㆑</hi>手而起者屬<hi rend="small">㆑</hi>實。皮膚之腫也。其痕窩而不<hi rend="small">㆑</hi>起者屬<hi rend="small">㆑</hi>虚。肉</ab>
+<ab xml:id="c024L09" type="column" n="L09">間之腫也。實者就<hi rend="small">㆓</hi>股間臘縫<hi rend="small">㆒</hi>而取<hi rend="small">㆑</hi>水。猶可<hi rend="small">㆑</hi>望<hi rend="small">㆑</hi>生矣。虚者則</ab>
+<ab xml:id="c024L10" type="column" n="L10">决不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>取也。鼓脹亦然。有<hi rend="small">㆓</hi>氣水之分<hi rend="small">㆒</hi>。腹中污液潴畜。若<hi rend="small">㆓</hi>囊</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">實<hi rend="small">㆑</hi>物。内漸盈滿。外漸怒張。至<hi rend="small">㆓</hi>殆如<hi rend="small">㆑</hi>鼓<hi rend="small">㆒</hi>。膨脹欲<hi rend="small">㆑</hi>裂。以<hi rend="small">㆑</hi>指彈<hi rend="small">㆑</hi>之</ab>
+<ab xml:id="c025R02" type="column" n="R02">或按<hi rend="small">㆑</hi>之。其運轉響動者水也。若腫硬緊滿。青筋絡繹。皮光</ab>
+<ab xml:id="c025R03" type="column" n="R03">射<hi rend="small">㆑</hi>人。按<hi rend="small">㆑</hi>之無<hi rend="small">㆑</hi>聲者氣也。水者可<hi rend="small">㆑</hi>刺。而氣者不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>刺也。要徴<hi rend="small">㆓</hi></ab>
+<ab xml:id="c025R04" type="column" n="R04">之胃氣<hi rend="small">㆒</hi>。若能食者。胃權猶存。可<hi rend="small">㆑</hi>刺矣。不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>食者胃權已亡。</ab>
+<ab xml:id="c025R05" type="column" n="R05">雖<hi rend="small">㆑</hi>水亦不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>刺也。能辨<hi rend="small">㆓</hi>此差別<hi rend="small">㆒</hi>。而親試體驗。知<hi rend="small">㆓</hi>經文之不<hi rend="small">㆒</hi></ab>
+<ab xml:id="c025R06" type="column" n="R06"><hi rend="small">㆑</hi>我欺<hi rend="small">㆒</hi>焉。故非<hi rend="small">㆑</hi>甄<hi rend="small">㆓</hi>腫之虚實。水氣之差別。胃氣之存亡<hi rend="small">㆒</hi>。決不</ab>
+<ab xml:id="c025R07" type="column" n="R07"><hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>刺也。蕃醫不<hi rend="small">㆓</hi>顧忌<hi rend="small">㆒</hi>一概施<hi rend="small">㆑</hi>之。戕<hi rend="small">㆑</hi>命不<hi rend="small">㆑</hi>少。因表為<hi rend="small">㆓</hi>後炯<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c025R08" type="column" n="R08">角法<hi rend="small">角字義未<hi rend="small">㆑</hi>詳。或云。角者喙<hi rend="small"><unclear>クチハシ</unclear></hi>也。喙形似<hi rend="small">㆑</hi>針。呉仁傑説<hi rend="small">㆓</hi>｜行露詩<hi rend="small">㆒</hi>誰謂雀無<hi rend="small">㆑</hi>角。蓋古謂<hi rend="small">㆑</hi>喙為<hi rend="small">㆑</hi>角。以<hi rend="small">㆑</hi>鍼刺<hi rend="small">㆓</hi>人體<hi rend="small">㆒</hi></hi></ab>
+<ab xml:id="c025R09" type="column" n="R09"><hi rend="small">猶<hi rend="small">㆓</hi>雀之｜啄<hi rend="small">㆑</hi>物<hi rend="small">㆒</hi>也。</hi></ab>
+<ab xml:id="c025R10" type="column" n="R10">刺<hi rend="small">㆓</hi>破患處<hi rend="small">㆒</hi>納<hi rend="small">㆓</hi>絮火於竹筒或硝子<hi rend="small">㆒</hi>。急點<hi rend="small">㆓</hi>着針口<hi rend="small">㆒</hi>則火氣能吸<hi rend="small">㆑</hi>血。</ab>
+<ab xml:id="c025L01" type="column" n="L01">候<hi rend="small">㆓</hi>血止<hi rend="small">㆒</hi>。放<hi rend="small">㆑</hi>筒去。此為<hi rend="small">㆓</hi>角法<hi rend="small">㆒</hi>。凡瘀血凝聚。焮腫疼痛。發<hi rend="small">㆓</hi>見於皮表<hi rend="small">㆒</hi></ab>
+<ab xml:id="c025L02" type="column" n="L02">者。視<hi rend="small">㆓</hi>其所在<hi rend="small">㆒</hi>。角<hi rend="small">㆑</hi>之則瘀血去。而疾患除矣。用<hi rend="small">㆓</hi>瓠瓢<hi rend="small">㆒</hi>亦同<hi rend="small">㆓</hi>其義<hi rend="small">㆒</hi>。角</ab>
+<ab xml:id="c025L03" type="column" n="L03">法。始出<hi rend="small">㆓</hi>於肘後方<hi rend="small">㆒</hi>。外臺有<hi rend="small">㆘</hi>角<hi rend="small">㆓</hi>療骨蒸<hi rend="small">㆒</hi>法<hi rend="small">㆖</hi>。又引<hi rend="small">㆓</hi>古今録驗<hi rend="small">㆒</hi>。蝎螫<hi rend="small">㆑</hi>人</ab>
+<ab xml:id="c025L04" type="column" n="L04">以<hi rend="small">㆑</hi>角療<hi rend="small">㆑</hi>之之法<hi rend="small">㆒</hi>。又療<hi rend="small">㆓</hi>金瘡得<hi rend="small">㆑</hi>風。身體痓強。口噤不<hi rend="small">㆑</hi>能<hi rend="small">㆑</hi>語<hi rend="small">㆒</hi>。瓠瓢燒</ab>
+<ab xml:id="c025L05" type="column" n="L05">麻燭薫<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。證類本草。引<hi rend="small">㆓</hi>兵部手集方<hi rend="small">㆒</hi>。治<hi rend="small">㆘</hi>發背頭未<hi rend="small">㆑</hi>成<hi rend="small">㆑</hi>瘡。及諸熱</ab>
+<ab xml:id="c025L06" type="column" n="L06">腫痛<hi rend="small">㆖</hi>。以<hi rend="small">㆓</hi>青竹筒<hi rend="small">㆒</hi>角<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。蘇沉良方。載<hi rend="small">㆘</hi>治<hi rend="small">㆓</hi>久嗽<hi rend="small">㆒</hi>火角法<hi rend="small">㆖</hi>。祁瑞竹堂經</ab>
+<ab xml:id="c025L07" type="column" n="L07">驗方吸筒<hi rend="small">㆒</hi>。濟急仙方竹筒吸毒<hi rend="small">㆒</hi>。外科正宗煮抜筒方<hi rend="small">㆒</hi>。並與<hi rend="small">㆓</hi>角法<hi rend="small">㆒</hi></ab>
+<ab xml:id="c025L08" type="column" n="L08">同。</ab>
+<ab xml:id="c025L09" type="column" n="L09">蜞鍼</ab>
+<ab xml:id="c025L10" type="column" n="L10">丹波雅忠所<hi rend="small">㆑</hi>著醫略抄。引<hi rend="small">㆓</hi>宋俠經心録<hi rend="small">㆒</hi>。収<hi rend="small">㆓</hi>蜞鍼法<hi rend="small">㆒</hi>。案。俠唐人。則</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">蜞鍼之方。亦古矣。陳藏器曰。水蛭本功<hi rend="small">㆑</hi>外。患<hi rend="small">㆓</hi>赤白遊疹。及癰腫</ab>
+<ab xml:id="c026R02" type="column" n="R02">毒<hi rend="small">㆒</hi>。取<hi rend="small">㆓</hi>十餘枚<hi rend="small">㆒</hi>。令<hi rend="small">㆑</hi>咂<hi rend="small">㆓</hi>病處<hi rend="small">㆒</hi>。取<hi rend="small">㆓</hi>皮皺肉白<hi rend="small">㆒</hi>。無<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>差也。冬日無<hi rend="small">㆓</hi>蛭蟲<hi rend="small">㆒</hi>。地</ab>
+<ab xml:id="c026R03" type="column" n="R03">中掘取。暖水養<hi rend="small">㆑</hi>之令<hi rend="small">㆑</hi>動。先洗<hi rend="small">㆓</hi>人皮<hi rend="small">㆒</hi>鹹<hi rend="small">㆒</hi>以<hi rend="small">㆓</hi>竹筒<hi rend="small">㆒</hi>盛<hi rend="small">㆑</hi>蛭綴<hi rend="small">㆑</hi>之。須史便</ab>
+<ab xml:id="c026R04" type="column" n="R04">咬。血滿自脱。更用<hi rend="small">㆓</hi>飢者<hi rend="small">㆒</hi>。外科精要。載<hi rend="small">㆓</hi>洪丞相蜞鍼法<hi rend="small">㆒</hi>。凡癰疽覺<hi rend="small">㆓</hi></ab>
+<ab xml:id="c026R05" type="column" n="R05">見稍大<hi rend="small">㆒</hi>。便以<hi rend="small">㆓</hi>井邊淨泥<hi rend="small">㆒</hi>傅<hi rend="small">㆓</hi>瘡頂上<hi rend="small">㆒</hi>。看<hi rend="small">㆓</hi>其瘡上有<hi rend="small">㆓</hi>一點先乾處<hi rend="small">㆒</hi>。即</ab>
+<ab xml:id="c026R06" type="column" n="R06">是正頂。先以<hi rend="small">㆓</hi>大筆管一筒<hi rend="small">㆒</hi>。安<hi rend="small">㆓</hi>於正頂上<hi rend="small">㆒</hi>。却用<hi rend="small">㆓</hi>大馬蜞一條<hi rend="small">㆒</hi>。安<hi rend="small">㆓</hi>其</ab>
+<ab xml:id="c026R07" type="column" n="R07">中<hi rend="small">㆒</hi>。頻以<hi rend="small">㆓</hi>冷水<hi rend="small">㆒</hi>灌<hi rend="small">㆑</hi>之。馬蜞當<hi rend="small">㆑</hi>吮<hi rend="small">㆓</hi>其正穴<hi rend="small">㆒</hi>。膿血出毒散是效。如<hi rend="small">㆓</hi>毒大</ab>
+<ab xml:id="c026R08" type="column" n="R08">蜞小<hi rend="small">㆒</hi>。須<hi rend="small">㆓</hi>三四條<hi rend="small">㆒</hi>。方見<hi rend="small">㆑</hi>功。腹傍黄者力大。若吮<hi rend="small">㆓</hi>着正穴<hi rend="small">㆒</hi>。蜞必死矣。</ab>
+<ab xml:id="c026R09" type="column" n="R09">其瘡即愈。若血不<hi rend="small">㆑</hi>止。以<hi rend="small">㆓</hi>藕節上泥<hi rend="small">㆒</hi>止<hi rend="small">㆑</hi>之。白茅花亦妙<hi rend="small">㆒</hi>。　皇國用<hi rend="small">㆓</hi></ab>
+<ab xml:id="c026R10" type="column" n="R10">蜞鍼<hi rend="small">㆒</hi>。見<hi rend="small">㆓</hi>于藤定家明月記。安貞元年條<hi rend="small">㆒</hi>。又出<hi rend="small">㆓</hi>于東鏡<hi rend="small">㆒</hi>及簾中抄。</ab>
+<ab xml:id="c026L01" type="column" n="L01">尺素往來等<hi rend="small">㆒</hi>。此法與<hi rend="small">㆓</hi>鍼角<hi rend="small">㆒</hi>略同。而令<hi rend="small">㆓</hi>患者<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>覺<hi rend="small">㆓</hi>疼痛<hi rend="small">㆒</hi>。更為<hi rend="small">㆓</hi>便宜<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c026L02" type="column" n="L02">然亦宜<hi rend="small">㆘</hi>詳<hi rend="small">㆔</hi>其病之因。與<hi rend="small">㆓</hi>證之状<hi rend="small">㆒</hi>。而用<hi rend="small">㆖</hi><hi rend="small">㆑</hi>之矣。</ab>
+<ab xml:id="c026L03" type="column" n="L03">附</ab>
+<ab xml:id="c026L04" type="column" n="L04">人身不<hi rend="small">㆑</hi>論<hi rend="small">㆓</hi>何處<hi rend="small">㆒</hi>。瘀血停聚。熱痛紅腫者。先淨<hi rend="small">㆓</hi>洗腫上<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>毛</ab>
+<ab xml:id="c026L05" type="column" n="L05">髮<hi rend="small">㆒</hi>處剃去<hi rend="small">㆑</hi>之。着<hi rend="small">㆓</hi>水蛭數條<hi rend="small">㆒</hi>。任<hi rend="small">㆓</hi>其咬咂<hi rend="small">㆒</hi>。飽滿自然脱下。若不</ab>
+<ab xml:id="c026L06" type="column" n="L06"><hi rend="small">㆑</hi>落。以<hi rend="small">㆓</hi>塩少許<hi rend="small">㆒</hi>摻<hi rend="small">㆑</hi>之即縮落。若血不<hi rend="small">㆑</hi>止者。以<hi rend="small">㆑</hi>指按<hi rend="small">㆓</hi>住之<hi rend="small">㆒</hi>即止。</ab>
+<ab xml:id="c026L07" type="column" n="L07">若其不<hi rend="small">㆑</hi>咂者。擦<hi rend="small">㆑</hi>膚令<hi rend="small">㆑</hi>熱。着<hi rend="small">㆑</hi>之即吮。</ab>
+<ab xml:id="c026L08" type="column" n="L08">刺絡</ab>
+<ab xml:id="c026L09" type="column" n="L09">血之浮<hi rend="small">㆓</hi>見于肌膚<hi rend="small">㆒</hi>者為<hi rend="small">㆑</hi>絡。潜<hi rend="small">㆓</hi>行于肉裏<hi rend="small">㆒</hi>者為<hi rend="small">㆑</hi>經。纒<hi rend="small">㆓</hi>繞九竅<hi rend="small">㆒</hi>。綢<hi rend="small">㆓</hi>繆</ab>
+<ab xml:id="c026L10" type="column" n="L10">百骸<hi rend="small">㆒</hi>。環會周旋。靡<hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>至。猶<hi rend="small">㆘</hi>地中有<hi rend="small">㆓</hi>川瀆<hi rend="small">㆒</hi>水由<hi rend="small">㆑</hi>之行<hi rend="small">㆖</hi>也。邪氣藏</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">府病形篇曰。經絡之相貫。如<hi rend="small">㆓</hi>環無<hi rend="small">㆒</hi><hi rend="small">㆑</hi>端。此之謂也。夫血流動灌漑。</ab>
+<ab xml:id="c027R02" type="column" n="R02">榮<hi rend="small">㆓</hi>養人身<hi rend="small">㆒</hi>。故一處鬱塞。則百體失<hi rend="small">㆑</hi>養。其害不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>勝殫<hi rend="small">㆒</hi>。方<hi rend="small">㆓</hi>此時<hi rend="small">㆒</hi>。非<hi rend="small">㆔</hi></ab>
+<ab xml:id="c027R03" type="column" n="R03">放<hi rend="small">㆓</hi>發之<hi rend="small">㆒</hi>。何以得<hi rend="small">㆑</hi>通。鍼解篇曰。宛陳則除<hi rend="small">㆑</hi>之<hi rend="small">㆒</hi>。經脉篇曰。刺<hi rend="small">㆓</hi>絡脉<hi rend="small">㆒</hi>者。</ab>
+<ab xml:id="c027R04" type="column" n="R04">必刺<hi rend="small">㆓</hi>其結上<hi rend="small">㆒</hi>。甚血者。雖<hi rend="small">㆑</hi>無<hi rend="small">㆑</hi>結急取<hi rend="small">㆑</hi>之。以寫<hi rend="small">㆓</hi>其邪<hi rend="small">㆒</hi>。而出<hi rend="small">㆓</hi>其血<hi rend="small">㆒</hi>。調經</ab>
+<ab xml:id="c027R05" type="column" n="R05">論篇曰。經<hi rend="small">甲乙經。｜作<hi rend="small">㆑</hi>絡</hi>有<hi rend="small">㆓</hi>留血<hi rend="small">㆒</hi>。血有<hi rend="small">㆑</hi>餘則寫<hi rend="small">㆓</hi>其盛經<hi rend="small">㆒</hi>。出<hi rend="small">㆓</hi>其血<hi rend="small">㆒</hi>。又曰。視<hi rend="small">㆓</hi></ab>
+<ab xml:id="c027R06" type="column" n="R06">其血絡<hi rend="small">㆒</hi>。刺<hi rend="small">㆓</hi>其血<hi rend="small">㆒</hi>。無<hi rend="small">㆑</hi>令<hi rend="small">㆘</hi>惡血得<hi rend="small">㆑</hi>入<hi rend="small">㆓</hi>於經<hi rend="small">㆒</hi>以成<hi rend="small">㆗</hi>其病<hi rend="small">㆖</hi>。刺禁篇曰。刺<hi rend="small">㆓</hi>肘</ab>
+<ab xml:id="c027R07" type="column" n="R07">中<hi rend="small">㆒</hi>。内陷氣歸<hi rend="small">㆑</hi>之。為<hi rend="small">㆑</hi>不<hi rend="small">㆓</hi>屈伸<hi rend="small">㆒</hi>。<hi rend="small">次注云。肘中。謂<hi rend="small">㆓</hi>肘屈｜折之中<hi rend="small">㆒</hi>。尺澤穴中也。</hi>刺腰痛篇曰。刺<hi rend="small">㆓</hi></ab>
+<ab xml:id="c027R08" type="column" n="R08">解脉<hi rend="small">㆒</hi>。在<hi rend="small">㆓</hi>郄中<hi rend="small">㆒</hi>。<hi rend="small">次注云。郄中。｜則委中穴。</hi>結絡如<hi rend="small">㆓</hi>黍米<hi rend="small">㆒</hi>刺<hi rend="small">㆑</hi>之。血射以黑見<hi rend="small">㆓</hi>赤血<hi rend="small">㆒</hi></ab>
+<ab xml:id="c027R09" type="column" n="R09">而已<hi rend="small">㆒</hi>。壽夭剛柔篇曰。久痺不<hi rend="small">㆑</hi>去<hi rend="small">㆑</hi>身者。視<hi rend="small">㆓</hi>其血絡<hi rend="small">㆒</hi>。盡出<hi rend="small">㆓</hi>其血<hi rend="small">㆒</hi>。禁服</ab>
+<ab xml:id="c027R10" type="column" n="R10">篇曰。寫<hi rend="small">㆓</hi>其血絡<hi rend="small">㆒</hi>。血盡不<hi rend="small">㆑</hi>殆矣<hi rend="small">㆒</hi>。扁鵲傳扁鵲治<hi rend="small">㆓</hi>虢太子<hi rend="small">㆒</hi>。使<hi rend="small">㆓</hi>子陽屬</ab>
+<ab xml:id="c027L01" type="column" n="L01"><hi rend="small">㆑</hi>鍼砥<hi rend="small">㆑</hi>石。以取<hi rend="small">㆓</hi>三陽五會<hi rend="small">㆒</hi>。取者。謂<hi rend="small">㆔</hi>刺<hi rend="small">㆑</hi>絡除<hi rend="small">㆓</hi>去其瘀滯<hi rend="small">㆒</hi>也。後世郭志</ab>
+<ab xml:id="c027L02" type="column" n="L02">邃痧脹玉衡。劉松峯雜疫論。共載<hi rend="small">㆘</hi>療<hi rend="small">㆓</hi>沙脹。疙瘩瘟。蝦蟆瘟<hi rend="small">㆒</hi>之法<hi rend="small">㆖</hi>。</ab>
+<ab xml:id="c027L03" type="column" n="L03">專用<hi rend="small">㆓</hi>放刮<hi rend="small">㆒</hi>。二子踵<hi rend="small">㆑</hi>事加<hi rend="small">㆑</hi>精。可<hi rend="small">㆔</hi>以為<hi rend="small">㆓</hi>法式<hi rend="small">㆒</hi>焉。安永間。平安有<hi rend="small">㆓</hi>垣本</ab>
+<ab xml:id="c027L04" type="column" n="L04">鍼源者<hi rend="small">㆒</hi>。善用<hi rend="small">㆓</hi>大鍼<hi rend="small">㆒</hi>出<hi rend="small">㆑</hi>血。治<hi rend="small">㆓</hi>衆疾<hi rend="small">㆒</hi>。事見<hi rend="small">㆓</hi>于熙載録<hi rend="small">㆒</hi>。要<hi rend="small">㆑</hi>之。自<hi rend="small">㆑</hi>非<hi rend="small">㆘</hi>讀<hi rend="small">㆓</hi>素</ab>
+<ab xml:id="c027L05" type="column" n="L05">靈甲乙<hi rend="small">㆒</hi>。明<hi rend="small">㆓</hi>經絡兪穴<hi rend="small">㆒</hi>。臨<hi rend="small">㆑</hi>症施<hi rend="small">㆖</hi><hi rend="small">㆑</hi>治。焉知<hi rend="small">㆓</hi>寫血之妙<hi rend="small">㆒</hi>哉。</ab>
+<ab xml:id="c027L06" type="column" n="L06">附</ab>
+<ab xml:id="c027L07" type="column" n="L07">刺<hi rend="small">㆓</hi>尺澤<hi rend="small">㆒</hi>法</ab>
+<ab xml:id="c027L08" type="column" n="L08">令<hi rend="small">㆓</hi>病者就<hi rend="small">㆑</hi>枕側卧<hi rend="small">㆒</hi>。下<hi rend="small">㆑</hi>左而取<hi rend="small">㆑</hi>右。下<hi rend="small">㆑</hi>右而取<hi rend="small">㆑</hi>左。<hi rend="small">側卧取<hi rend="small">㆑</hi>之。則｜無<hi rend="small">㆓</hi>暈倒眩悸</hi></ab>
+<ab xml:id="c027L09" type="column" n="L09">之患<hi rend="small">㆒</hi>。先将<hi rend="small">㆓</hi>綿布幅一寸長二尺五寸許<hi rend="small">㆒</hi>。緊<hi rend="small">㆓</hi>紮肘後<hi rend="small">㆒</hi>。令<hi rend="small">㆘</hi>病者握<hi rend="small">㆓</hi></ab>
+<ab xml:id="c027L10" type="column" n="L10"><hi rend="small">㆑</hi>物努力張<hi rend="small">㆖</hi>。絡就<hi rend="small">㆓</hi>絡脉怒張處<hi rend="small">㆒</hi>下<hi rend="small">㆑</hi>針。血輒迸出。豫備<hi rend="small">㆓</hi>銅盤<hi rend="small">㆒</hi>受</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01"><hi rend="small">㆑</hi>之。盤中安<hi rend="small">㆑</hi>布<hi rend="small">㆓</hi>白紙<hi rend="small">㆒</hi>。以辨<hi rend="small">㆓</hi>血色<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>鮮絳者<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>瘀濁者<hi rend="small">㆒</hi>。有<hi rend="small">㆓</hi>紫黯</ab>
+<ab xml:id="c028R02" type="column" n="R02">者<hi rend="small">㆒</hi>。更量<hi rend="small">㆓</hi>血之多少<hi rend="small">㆒</hi>而處<hi rend="small">㆓</hi>分之<hi rend="small">㆒</hi>。若少則令<hi rend="small">㆘</hi><hi rend="small">㆓</hi>病者<hi rend="small">㆒</hi>極力握<hi rend="small">㆖</hi><hi rend="small">㆑</hi>物。血</ab>
+<ab xml:id="c028R03" type="column" n="R03">便易<hi rend="small">㆑</hi>出。若多則解<hi rend="small">㆑</hi>縛啓<hi rend="small">㆑</hi>握。血即止。乃摩<hi rend="small">㆓</hi>擦瘡痕<hi rend="small">㆒</hi>。令<hi rend="small">㆓</hi>之屈<hi rend="small">㆒</hi><hi rend="small">㆑</hi>臂</ab>
+<ab xml:id="c028R04" type="column" n="R04">須臾得<hi rend="small">㆑</hi>安。凡血量重七十錢至<hi rend="small">㆓</hi>百五十錢<hi rend="small">㆒</hi>為<hi rend="small">㆑</hi>率。須<hi rend="small">㆘</hi>觀<hi rend="small">㆓</hi>體之</ab>
+<ab xml:id="c028R05" type="column" n="R05">強弱。與<hi rend="small">㆓</hi>毒之淺深<hi rend="small">㆒</hi>。而斟酌<hi rend="small">㆖</hi>焉。頭痛。齒痛。目疾。頭瘡。耳鳴。肩</ab>
+<ab xml:id="c028R06" type="column" n="R06">背強急。凡係<hi rend="small">㆓</hi>上實<hi rend="small">㆒</hi>者。殊有<hi rend="small">㆑</hi>效。</ab>
+<ab xml:id="c028R07" type="column" n="R07">刺<hi rend="small">㆓</hi>委中<hi rend="small">㆒</hi>法</ab>
+<ab xml:id="c028R08" type="column" n="R08">先将<hi rend="small">㆑</hi>布。緊<hi rend="small">㆓</hi>紮病者膝上<hi rend="small">㆒</hi>。就<hi rend="small">㆑</hi>枕側卧。令<hi rend="small">㆓</hi>病者伸<hi rend="small">㆒</hi><hi rend="small">㆑</hi>脚。踵<hi rend="small">㆓</hi>柱或壁<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c028R09" type="column" n="R09">待<hi rend="small">㆓</hi>絡脉怒張<hi rend="small">㆒</hi>而刺<hi rend="small">㆑</hi>之。血即出。<hi rend="small"><unclear>緊</unclear>如<hi rend="small">㆓</hi>刺<hi rend="small">㆓</hi>｜尺澤<hi rend="small">㆒</hi>法。<hi rend="small">㆖</hi></hi>腰痛。脚腫。産難。不月。</ab>
+<ab xml:id="c028R10" type="column" n="R10">臁瘡。黴毒。係<hi rend="small">㆓</hi>下實<hi rend="small">㆒</hi>者。有<hi rend="small">㆑</hi>效。</ab>
+<ab xml:id="c028L01" type="column" n="L01">刺<hi rend="small">㆓</hi>少商<hi rend="small">㆒</hi>法。<hi rend="small">穴在<hi rend="small">㆓</hi>手大｜指端内側<hi rend="small">㆒</hi></hi></ab>
+<ab xml:id="c028L02" type="column" n="L02">将<hi rend="small">㆓</hi>細線<hi rend="small">㆒</hi>。緊<hi rend="small">㆓</hi>紮大指横紋處<hi rend="small">㆒</hi>。刺<hi rend="small">㆑</hi>之。治<hi rend="small">㆓</hi>喉痺。喉癰。驚癇。卒倒<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c028L03" type="column" n="L03">刺<hi rend="small">㆓</hi>大敦<hi rend="small">㆒</hi>法。<hi rend="small">穴在<hi rend="small">㆓</hi>足大指｜端聚毛中<hi rend="small">㆒</hi>。</hi></ab>
+<ab xml:id="c028L04" type="column" n="L04">刺法同<hi rend="small">㆑</hi>上。治<hi rend="small">㆓</hi>頽疝。睾丸疼腫<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c028L05" type="column" n="L05">刺<hi rend="small">㆓</hi>額上<hi rend="small">㆒</hi>法。</ab>
+<ab xml:id="c028L06" type="column" n="L06">令<hi rend="small">㆓</hi>病者<hi rend="small">㆒</hi>。将<hi rend="small">㆓</hi>縛布<hi rend="small">㆒</hi>。纏<hi rend="small">㆓</hi>紮喉下<hi rend="small">㆒</hi>。絡脉即張。輕輕刺<hi rend="small">㆑</hi>之。治<hi rend="small">㆓</hi>偏正頭</ab>
+<ab xml:id="c028L07" type="column" n="L07">痛。赤眼疼痛<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c028L08" type="column" n="L08">刺<hi rend="small">㆓</hi>鼻中<hi rend="small">㆒</hi>法。</ab>
+<ab xml:id="c028L09" type="column" n="L09">以<hi rend="small">㆓</hi>金創鍼<hi rend="small">㆒</hi>。就<hi rend="small">㆓</hi>鼻中<hi rend="small">㆒</hi>。輕輕刺<hi rend="small">㆑</hi>之。血即滴出。備<hi rend="small">㆑</hi>器受<hi rend="small">㆑</hi>之。治<hi rend="small">㆓</hi>赤眼</ab>
+<ab xml:id="c028L10" type="column" n="L10">連額疼痛。及鼻生<hi rend="small">㆒</hi><hi rend="small">㆑</hi>瘡。</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">刺<hi rend="small">㆓</hi>舌下<hi rend="small">㆒</hi>法。</ab>
+<ab xml:id="c029R02" type="column" n="R02">舌下左右。挾<hi rend="small">㆑</hi>柱之絡。是也。矯<hi rend="small">㆑</hi>舌刺<hi rend="small">㆑</hi>之。治<hi rend="small">㆓</hi>咽喉腫痛。及木舌</ab>
+<ab xml:id="c029R03" type="column" n="R03">重舌<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c029R04" type="column" n="R04">刺<hi rend="small">㆓</hi>外腎<hi rend="small">㆒</hi>法。</ab>
+<ab xml:id="c029R05" type="column" n="R05">以<hi rend="small">㆑</hi>糸。紮<hi rend="small">㆓</hi>莖根<hi rend="small">㆒</hi>。見<hi rend="small">㆓</hi>筋絡怒張<hi rend="small">㆒</hi>刺<hi rend="small">㆑</hi>之。治<hi rend="small">㆓</hi>瘡毒腫痛。搔痒難<hi rend="small">㆑</hi>堪者<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c029R06" type="column" n="R06">凡鍼刺無<hi rend="small">㆓</hi>定處<hi rend="small">㆒</hi>。毒之所<hi rend="small">㆑</hi>聚。刺<hi rend="small">㆑</hi>之有<hi rend="small">㆑</hi>効。刺<hi rend="small">㆓</hi>百會<hi rend="small">㆒</hi>。治<hi rend="small">㆓</hi>腦痛頭瘡<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c029R07" type="column" n="R07">刺<hi rend="small">㆓</hi>目眥眼瞼<hi rend="small">㆒</hi>。治<hi rend="small">㆓</hi>赤眼焮腫。努肉遮<hi rend="small">㆑</hi>睛。爛瞼癢疼<hi rend="small">㆒</hi>。刺<hi rend="small">㆓</hi>齦肉<hi rend="small">㆒</hi>。治<hi rend="small">㆓</hi></ab>
+<ab xml:id="c029R08" type="column" n="R08">齒牙疼痛。齦腫。齦風鑽齒疳<hi rend="small">㆒</hi>。其他酒皶鼻。痰疱。頑癬。臁瘡。</ab>
+<ab xml:id="c029R09" type="column" n="R09">可<hi rend="small">㆑</hi>刺者。猶多矣。宜<hi rend="small">㆘</hi>候<hi rend="small">㆓</hi>毒之所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>聚。而疏<hi rend="small">㆗</hi>其所<hi rend="small">㆖</hi><hi rend="small">㆑</hi>壅。有<hi rend="small">㆓</hi>意外之功<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c029R10" type="column" n="R10">引痘</ab>
+<ab xml:id="c029L01" type="column" n="L01">張氏醫通。載<hi rend="small">㆓</hi>種痘之説<hi rend="small">㆒</hi>。云始<hi rend="small">㆑</hi>自<hi rend="small">㆓</hi>江左<hi rend="small">㆒</hi>。達<hi rend="small">㆓</hi>於燕齊<hi rend="small">㆒</hi>。近則遍行<hi rend="small">㆓</hi>南北<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c029L02" type="column" n="L02">詳<hi rend="small">㆓</hi>究其源<hi rend="small">㆒</hi>。云自<hi rend="small">㆓</hi>玄女降乩之方<hi rend="small">㆒</hi>。醫宗金鑑。有<hi rend="small">㆓</hi>種痘一法<hi rend="small">㆒</hi>。傳云。自<hi rend="small">㆓</hi></ab>
+<ab xml:id="c029L03" type="column" n="L03"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c029L04" type="column" n="L04"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c029L05" type="column" n="L05"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c029L06" type="column" n="L06"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c029L07" type="column" n="L07"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<ab xml:id="c029L08" type="column" n="L08">輾相傳。遂延<hi rend="small">㆓</hi>蔓海内<hi rend="small">㆒</hi>。</ab>
+<ab xml:id="c029L09" type="column" n="L09">附</ab>
+<ab xml:id="c029L10" type="column" n="L10"><gap reason="editorial" unit="column" quantity="1"/></ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01"><hi rend="small">見<hi rend="small">㆓</hi>于嘶<hi rend="small">ス</hi>噹<hi rend="small">タ</hi><unclear>陳</unclear><hi rend="small">トン</hi>。及｜邱嬉引痘書<hi rend="small">㆒</hi>。</hi>避<hi rend="small">㆑</hi>痘之術。而非<hi rend="small">㆓</hi>真痘<hi rend="small">㆒</hi>也。猶<hi rend="small">㆘</hi>餌<hi rend="small">㆓</hi>紫河車<hi rend="small">㆒</hi>而不</ab>
+<ab xml:id="c030R02" type="column" n="R02"><hi rend="small">㆑</hi>出<hi rend="small">㆑</hi>痘。<hi rend="small">初年小兒。十三日。以<hi rend="small">㆓</hi>本身剪下臍帶<hi rend="small">㆒</hi>。燒灰。以<hi rend="small">㆓</hi>乳汁<hi rend="small">㆒</hi>調｜服。可<hi rend="small">㆑</hi>免<hi rend="small">㆓</hi>痘患<hi rend="small">㆒</hi>。或入<hi rend="small">㆓</hi>朱砂少許<hi rend="small">㆒</hi>。共見<hi rend="small">㆓</hi>保幼大全<hi rend="small">㆒</hi>。正字通</hi></ab>
+<ab xml:id="c030R03" type="column" n="R03"><hi rend="small">等書。案。人胞。始載<hi rend="small">㆓</hi>于陳氏本草<hi rend="small">㆒</hi>。朱震亨專言<hi rend="small">㆓</hi>其功<hi rend="small">㆒</hi>。然難<hi rend="small">㆓</hi>悉｜信<hi rend="small">㆒</hi>。但餌<hi rend="small">㆓</hi>之於嬰兒<hi rend="small">㆒</hi>。全身發<hi rend="small">㆑</hi>疹者。不<hi rend="small">㆑</hi>罹<hi rend="small">㆓</hi>痘患<hi rend="small">㆒</hi>。是為<hi rend="small">㆑</hi>奇而已。</hi></ab>
+<ab xml:id="c030R04" type="column" n="R04">服<hi rend="small">㆓</hi>三豆神方<hi rend="small">㆒</hi>。而免<hi rend="small">㆗</hi>痘厄<hi rend="small">㆖</hi>。<hi rend="small">稀痘神方。赤豆。黑豆。緑豆。甘草。各｜一兩。為<hi rend="small">㆓</hi>細末<hi rend="small">㆒</hi>。斬<hi rend="small">㆓</hi>新竹筒<hi rend="small">㆒</hi>。去<hi rend="small">㆑</hi>皮。兩頭</hi></ab>
+<ab xml:id="c030R05" type="column" n="R05"><hi rend="small">留<hi rend="small">㆑</hi>節。穿<hi rend="small">㆓</hi>一孔<hi rend="small">㆒</hi>。納<hi rend="small">㆓</hi>藥末<hi rend="small">㆒</hi>。杉木粘。塞<hi rend="small">㆓</hi>其孔<hi rend="small">㆒</hi>。黄蠟封<hi rend="small">㆓</hi>筒外<hi rend="small">㆒</hi>。以<hi rend="small">㆓</hi>小繩<hi rend="small">㆒</hi>｜繫<hi rend="small">㆑</hi>之。候<hi rend="small">㆓</hi>臘月<hi rend="small">㆒</hi>。投<hi rend="small">㆓</hi>厠中<hi rend="small">㆒</hi>。滿<hi rend="small">㆓</hi>一月<hi rend="small">㆒</hi>取出。洗淨風乾。每藥一兩。梅</hi></ab>
+<ab xml:id="c030R06" type="column" n="R06"><hi rend="small">花片三錢。和勻。兒大者。用<hi rend="small">㆓</hi>一錢<hi rend="small">㆒</hi>。小者用<hi rend="small">㆓</hi>五分<hi rend="small">㆒</hi>。服後忌<hi rend="small">㆓</hi>葷｜腥<hi rend="small">㆒</hi>十二日。解<hi rend="small">㆓</hi>出黑糞<hi rend="small">㆒</hi>。是其驗。如<hi rend="small">㆓</hi>其詳説<hi rend="small">㆒</hi>。見<hi rend="small">㆓</hi>于本朝食鑑<hi rend="small">㆒</hi>。</hi>蓋</ab>
+<ab xml:id="c030R07" type="column" n="R07">痘毒者。根<hi rend="small">㆓</hi>之於胚胎<hi rend="small">㆒</hi>。發<hi rend="small">㆓</hi>之於時氣<hi rend="small">㆒</hi>。故種<hi rend="small">㆑</hi>之之術。非<hi rend="small">㆓</hi>易易可<hi rend="small">㆒</hi></ab>
+<ab xml:id="c030R08" type="column" n="R08"><hi rend="small">㆑</hi>施也。余亦嘗試<hi rend="small">㆑</hi>之。驗則有<hi rend="small">㆑</hi>之。但其先天毒深者。必遺<hi rend="small">㆓</hi>巨害</ab>
+<ab xml:id="c030R09" type="column" n="R09">矣。聶久吾<hi rend="small">㆒</hi>論<hi rend="small">㆑</hi>痘曰。胎毒。潛<hi rend="small">㆓</hi>伏于五藏<hi rend="small">㆒</hi>。有<hi rend="small">㆑</hi>觸則發。無<hi rend="small">㆑</hi>觸則不</ab>
+<ab xml:id="c030R10" type="column" n="R10"><hi rend="small">㆑</hi>發。故發有<hi rend="small">㆓</hi>遲速<hi rend="small">㆒</hi>。當<hi rend="small">㆓</hi>其未<hi rend="small">㆑</hi>發時<hi rend="small">㆒</hi>。形氣俱泯。無<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>端倪<hi rend="small">㆒</hi>。若<hi rend="small">㆓</hi>未<hi rend="small">㆑</hi>燧</ab>
+<ab xml:id="c030L01" type="column" n="L01">之火<hi rend="small">㆒</hi>何處尋覔。又何解釋。預解<hi rend="small">㆓</hi>痘毒<hi rend="small">㆒</hi>諸方。無<hi rend="small">㆑</hi>故而逐<hi rend="small">㆓</hi>寇通</ab>
+<ab xml:id="c030L02" type="column" n="L02">都<hi rend="small">㆒</hi>。不<hi rend="small">㆑</hi>近<hi rend="small">㆑</hi>理也。又曰。其毒氣發<hi rend="small">㆑</hi>自<hi rend="small">㆓</hi>五藏<hi rend="small">㆒</hi>。實動<hi rend="small">㆓</hi>五藏真氣<hi rend="small">㆒</hi>。全賴<hi rend="small">㆓</hi></ab>
+<ab xml:id="c030L03" type="column" n="L03">血氣<hi rend="small">㆒</hi>。送<hi rend="small">㆓</hi>毒氣<hi rend="small">㆒</hi>而出<hi rend="small">㆓</hi>之外<hi rend="small">㆒</hi>。運<hi rend="small">㆓</hi>化之<hi rend="small">㆒</hi>而成<hi rend="small">㆑</hi>漿。收<hi rend="small">㆓</hi>結之<hi rend="small">㆒</hi>而成<hi rend="small">㆑</hi>痂。而</ab>
+<ab xml:id="c030L04" type="column" n="L04">後藏府可<hi rend="small">㆑</hi>安。若血氣送<hi rend="small">㆓</hi>毒氣<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>出。則毒氣反攻<hi rend="small">㆓</hi>藏府<hi rend="small">㆒</hi>。如<hi rend="small">㆓</hi>寇</ab>
+<ab xml:id="c030L05" type="column" n="L05">作<hi rend="small">㆓</hi>于都城中<hi rend="small">㆒</hi>。主者不<hi rend="small">㆑</hi>能<hi rend="small">㆘</hi>操<hi rend="small">㆑</hi>謀奮<hi rend="small">㆑</hi>武逐<hi rend="small">㆑</hi>之出<hi rend="small">㆖</hi><hi rend="small">㆑</hi>外。致<hi rend="small">㆑</hi>令<hi rend="small">㆓</hi>操<hi rend="small">㆑</hi>戈内</ab>
+<ab xml:id="c030L06" type="column" n="L06">攻<hi rend="small">㆒</hi>。安得<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>危。故用<hi rend="small">㆑</hi>藥如<hi rend="small">㆑</hi>用<hi rend="small">㆑</hi>兵。不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>透<hi rend="small">㆓</hi>此理<hi rend="small">㆒</hi>也。此説頗精</ab>
+<ab xml:id="c030L07" type="column" n="L07">核。足<hi rend="small">㆕</hi>以確<hi rend="small">㆔</hi>痘瘡為<hi rend="small">㆓</hi>胎毒<hi rend="small">㆒</hi>矣。蓋男女之精。和合成<hi rend="small">㆑</hi>體。父之精。</ab>
+<ab xml:id="c030L08" type="column" n="L08">屬<hi rend="small">㆑</hi>氣。母之精。屬<hi rend="small">㆑</hi>血。父之精發<hi rend="small">㆓</hi>于疹<hi rend="small">㆒</hi>。母之精發<hi rend="small">㆓</hi>于痘<hi rend="small">㆒</hi>。感<hi rend="small">㆑</hi>時一</ab>
+<ab xml:id="c030L09" type="column" n="L09">發。然後人身始安。譬如<hi rend="small">㆓</hi>蟬蛇之脱<hi rend="small">㆑</hi>皮。草木之解<hi rend="small">㆑</hi>甲<hi rend="small">㆒</hi>。新陳相</ab>
+<ab xml:id="c030L10" type="column" n="L10">代<hi rend="small">㆒</hi>勢所<hi rend="small">㆓</hi>必然<hi rend="small">㆒</hi>也。其少<hi rend="small">㆓</hi>于古<hi rend="small">㆒</hi>。而多<hi rend="small">㆓</hi>于今<hi rend="small">㆒</hi>者。氣運所<hi rend="small">㆑</hi>令<hi rend="small">㆑</hi>然。其痘</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">有<hi rend="small">㆓</hi>峻易<hi rend="small">㆒</hi>者。係<hi rend="small">㆜</hi>于胎毒有<hi rend="small">㆓</hi>淺深<hi rend="small">㆒</hi>。與<hi rend="small">㆛</hi>時氣有<hi rend="small">㆓</hi>酷薄<hi rend="small">㆒</hi>。感觸有<hi rend="small">㆚</hi>輕重<hi rend="small">㆙</hi>。</ab>
+<ab xml:id="c031R02" type="column" n="R02">其均不<hi rend="small">㆑</hi>免<hi rend="small">㆓</hi>一感<hi rend="small">㆒</hi>者。皆天也。今引痘家。乃欲<hi rend="small">㆘</hi>以<hi rend="small">㆓</hi>人力<hi rend="small">㆒</hi>勝<hi rend="small">㆗</hi>天運<hi rend="small">㆖</hi>。</ab>
+<ab xml:id="c031R03" type="column" n="R03">苟冀<hi rend="small">㆓</hi>目前之安<hi rend="small">㆒</hi>。不<hi rend="small">㆑</hi>顧<hi rend="small">㆓</hi>日後之患<hi rend="small">㆒</hi>。殆不<hi rend="small">㆑</hi>知<hi rend="small">㆓</hi>天定勝<hi rend="small">㆑</hi>人之理<hi rend="small">㆒</hi>也。</ab>
+<ab xml:id="c031R04" type="column" n="R04">夫人無<hi rend="small">㆑</hi>病而餌<hi rend="small">㆑</hi>藥。必受<hi rend="small">㆓</hi>其害<hi rend="small">㆒</hi>。痘毒未<hi rend="small">㆑</hi>動。強引<hi rend="small">㆑</hi>之。輕者或可</ab>
+<ab xml:id="c031R05" type="column" n="R05"><hi rend="small">㆑</hi>無<hi rend="small">㆑</hi>害。至<hi rend="small">㆓</hi>其重者<hi rend="small">㆒</hi>。則數顆種子。安得<hi rend="small">㆓</hi>發泄無<hi rend="small">㆒</hi><hi rend="small">㆑</hi>餘。譬如<hi rend="small">㆓</hi>流水壅<hi rend="small">㆓</hi></ab>
+<ab xml:id="c031R06" type="column" n="R06">之於此<hi rend="small">㆒</hi>必决<hi rend="small">㆓</hi>於彼<hi rend="small">㆒</hi>。潰冒衝突。變不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>測。極<hi rend="small">㆓</hi>其所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>底。畜毒之</ab>
+<ab xml:id="c031R07" type="column" n="R07">災。為<hi rend="small">㆓</hi>驚風<hi rend="small">㆒</hi>。為<hi rend="small">㆓</hi>馬脾風<hi rend="small">㆒</hi>。為<hi rend="small">㆓</hi>哮喘<hi rend="small">㆒</hi>。疳癖。蛔蟲。顚癇。勞瘵。痘厄雖</ab>
+<ab xml:id="c031R08" type="column" n="R08"><hi rend="small">㆑</hi>免劇疾隨起。以<hi rend="small">㆓</hi>余所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>觀寔繁有<hi rend="small">㆑</hi>徒。古人有<hi rend="small">㆑</hi>言逆<hi rend="small">㆑</hi>天不祥。古</ab>
+<ab xml:id="c031R09" type="column" n="R09">聖人設<hi rend="small">㆓</hi>醫藥<hi rend="small">㆒</hi>。以助<hi rend="small">㆓</hi>造化所<hi rend="small">㆒</hi><hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>及苟助以<hi rend="small">㆑</hi>道。痘厄可<hi rend="small">㆑</hi>救至<hi rend="small">㆓</hi>其</ab>
+<ab xml:id="c031R10" type="column" n="R10">不<hi rend="small">㆑</hi>可<hi rend="small">㆑</hi>救<hi rend="small">㆒</hi>。命也。豈惟痘而已哉。或疑。西肥五島。有<hi rend="small">㆓</hi>未<hi rend="small">㆑</hi>染<hi rend="small">㆑</hi>痘之</ab>
+<ab xml:id="c031L01" type="column" n="L01">地<hi rend="small">㆒</hi>。村人或染。移<hi rend="small">㆓</hi>之山中<hi rend="small">㆒</hi>。嚴使<hi rend="small">㆓</hi>村人避<hi rend="small">㆒</hi><hi rend="small">㆑</hi>之。是以其毒不<hi rend="small">㆑</hi>蔓。據<hi rend="small">㆓</hi></ab>
+<ab xml:id="c031L02" type="column" n="L02">子之説<hi rend="small">㆒</hi>。則西肥之人。獨無<hi rend="small">㆓</hi>胎毒<hi rend="small">㆒</hi>乎。曰。非也。病因<hi rend="small">㆓</hi>風土<hi rend="small">㆒</hi>而異。</ab>
+<ab xml:id="c031L03" type="column" n="L03">胎毒之發。不<hi rend="small">㆓</hi>止痘而已<hi rend="small">㆒</hi>也。是以岐伯有<hi rend="small">㆓</hi>異法方宜論<hi rend="small">㆒</hi>。孫氏</ab>
+<ab xml:id="c031L04" type="column" n="L04">有<hi rend="small">㆓</hi>方土之説<hi rend="small">㆒</hi>。不<hi rend="small">㆘</hi>啻高燥之地多<hi rend="small">㆓</hi>瘧疾<hi rend="small">㆒</hi>。卑濕之地多<hi rend="small">㆗</hi>脚氣<hi rend="small">㆖</hi>。疾</ab>
+<ab xml:id="c031L05" type="column" n="L05">病隨<hi rend="small">㆑</hi>地。各異<hi rend="small">㆓</hi>其証<hi rend="small">㆒</hi>。徐洄溪輩。既辨<hi rend="small">㆑</hi>之矣。西肥之不<hi rend="small">㆑</hi>染<hi rend="small">㆑</hi>痘亦</ab>
+<ab xml:id="c031L06" type="column" n="L06">風氣所<hi rend="small">㆑</hi>令<hi rend="small">㆑</hi>然。風氣一變。疾病亦從而變。痘之少<hi rend="small">㆓</hi>于古<hi rend="small">㆒</hi>。而多<hi rend="small">㆓</hi></ab>
+<ab xml:id="c031L07" type="column" n="L07">于今<hi rend="small">㆒</hi>。吾安知<hi rend="small">㆑</hi>非<hi rend="small">㆘</hi>西肥與<hi rend="small">㆓</hi>他土<hi rend="small">㆒</hi>類<hi rend="small">㆖</hi>乎哉。</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">醫事啓源終</ab>
+<ab xml:id="c032L01" type="column" n="L01">跋</ab>
+<ab xml:id="c032L02" type="column" n="L02">自洋學一開。人皆喜新厭舊。往</ab>
+<ab xml:id="c032L03" type="column" n="L03">聖遺訓棄如土。阮宮保曰。西洋</ab>
+<ab xml:id="c032L04" type="column" n="L04">人言天地之理最精。其實莫非</ab>
+<ab xml:id="c032L05" type="column" n="L05">三代以來古法所舊有。後之學</ab>
+<ab xml:id="c032L06" type="column" n="L06">者。喜其新而宗之。疑其奇而闢</ab>
+<ab xml:id="c032L07" type="column" n="L07">之。皆非也。如醫法爲最然。惜乎</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">未有好事者爲之辯也。吾友今村</ab>
+<ab xml:id="c033R02" type="column" n="R02">祗卿。乃起而辯之。書僅一卷。博</ab>
+<ab xml:id="c033R03" type="column" n="R03">而能確。辭無支葉。足以鉗鴃舌</ab>
+<ab xml:id="c033R04" type="column" n="R04">之口。而胠蒙者之惑矣。祗卿著</ab>
+<ab xml:id="c033R05" type="column" n="R05">書數部。此特一斑云</ab>
+<ab xml:id="c033R06" type="column" n="R06">栗園淺田惟常</ab>
+<ab xml:id="c033L01" type="column" n="L01">家君刀圭之暇。以<hi rend="small">㆓</hi>著述<hi rend="small">㆒</hi>爲<hi rend="small">㆑</hi>娛。脱<hi rend="small">㆑</hi>藁者已若干種。</ab>
+<ab xml:id="c033L02" type="column" n="L02">頃者使<hi rend="small">㆔</hi>芳校<hi rend="small">㆓</hi>舊稿<hi rend="small">㆒</hi>。因得<hi rend="small">㆓</hi>此篇<hi rend="small">㆒</hi>。退謂<hi rend="small">㆓</hi>生徒<hi rend="small">㆒</hi>。曰此書</ab>
+<ab xml:id="c033L03" type="column" n="L03">雖<hi rend="small">㆓</hi>小品<hi rend="small">㆒</hi>。足<hi rend="small">㆔</hi>以醒<hi rend="small">㆓</hi>世醫之夢寐<hi rend="small">㆒</hi>。遂相共謀。將<hi rend="small">㆑</hi>梓<hi rend="small">㆑</hi>之。</ab>
+<ab xml:id="c033L04" type="column" n="L04">家君曰。蕞爾漫録。遺漏亦多。且漢蕃相抗。猶<hi rend="small">㆓</hi>晉</ab>
+<ab xml:id="c033L05" type="column" n="L05">戎之角牴<hi rend="small">㆒</hi>。適足<hi rend="small">㆔</hi>以取<hi rend="small">㆓</hi>嗤於高人<hi rend="small">㆒</hi>耳。夫軒岐之道</ab>
+<ab xml:id="c033L06" type="column" n="L06">之大。較<hi rend="small">㆓</hi>之於諸蕃醫術<hi rend="small">㆒</hi>。猶<hi rend="small">㆘</hi>日月之與<hi rend="small">㆓</hi>燭火<hi rend="small">㆒</hi>。滄溟</ab>
+<ab xml:id="c033L07" type="column" n="L07">之與<hi rend="small">㆗</hi>蹄涔<hi rend="small">㆖</hi>。其大小邪正。不<hi rend="small">㆘</hi>俟<hi rend="small">㆓</hi>智者<hi rend="small">㆒</hi>而後知<hi rend="small">㆖</hi>矣。猶</ab>
+<ab xml:id="c033L08" type="column" n="L08">何梓之爲。芳曰誠然矣。雖<hi rend="small">㆑</hi>然今世之醫。不<hi rend="small">㆔</hi>特不<hi rend="small">㆓</hi></ab>
+<ab xml:id="c033L09" type="column" n="L09"><hi rend="small">㆑</hi>知<hi rend="small">㆓</hi>我道之廣大精微<hi rend="small">㆒</hi>。并不<hi rend="small">㆑</hi>知<hi rend="small">㆘</hi>蕃醫剽<hi rend="small">㆓</hi>襲漢法<hi rend="small">㆒</hi>以</ab>
+<ab xml:id="c033L10" type="column" n="L10">爲<hi rend="small">㆗</hi>己有<hi rend="small">㆖</hi>。而弔<unclear>詭</unclear>承<hi rend="small">㆑</hi><unclear>謬</unclear>。逞<hi rend="small">㆑</hi>意鼓簧。公然弄<hi rend="small">㆓</hi>人命於</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">股掌之間<hi rend="small">㆒</hi>。其害有<hi rend="small">㆘</hi>不<hi rend="small">㆑</hi>可<hi rend="small">㆓</hi>勝言<hi rend="small">㆒</hi>者<hi rend="small">㆖</hi>。何置<hi rend="small">㆓</hi>諸度外<hi rend="small">㆒</hi>。此</ab>
+<ab xml:id="c034R02" type="column" n="R02">篇引援該博。一覽可<hi rend="small">㆔</hi>以知<hi rend="small">㆓</hi>我道無<hi rend="small">㆒</hi><hi rend="small">㆑</hi>所<hi rend="small">㆑</hi>不<hi rend="small">㆑</hi>備矣。謂<hi rend="small">㆓</hi></ab>
+<ab xml:id="c034R03" type="column" n="R03">之後學之津筏。醫門之慈航<hi rend="small">㆒</hi>。固非<hi rend="small">㆑</hi>誣也。生徒之</ab>
+<ab xml:id="c034R04" type="column" n="R04">請盍<hi rend="small">㆑</hi>許。家君哂而頷<hi rend="small">㆑</hi>之。迨<hi rend="small">㆓</hi>梓成<hi rend="small">㆒</hi>。謹理<hi rend="small">㆓</hi>前言<hi rend="small">㆒</hi>以爲</ab>
+<ab xml:id="c034R05" type="column" n="R05"><hi rend="small">㆑</hi>跋。</ab>
+<ab xml:id="c034R06" type="column" n="R06">文久二年　歳次壬戌春二月　男芳拜識</ab>
+<ab xml:id="c034R07" type="column" n="R07">小川愼書</ab>
+<ab xml:id="c034L01" type="column" n="L01">了菴今村先生著述目録</ab>
+<ab xml:id="c034L02" type="column" n="L02">傷寒論私考　八卷</ab>
+<ab xml:id="c034L03" type="column" n="L03">傷寒論ヲ讀ムハ假令ハ詩ノ物ヲ比シ易ノ象ヲ假ルカ如シ句外ニ餘義アリ字外ニ</ab>
+<ab xml:id="c034L04" type="column" n="L04">微旨アリテ此ニ詳カナレハ彼ニ畧シ文ヲ互ニシテ義ヲ示シ數症ヲ混同シテ治法一</ab>
+<ab xml:id="c034L05" type="column" n="L05">端ヲ擧方ヲ出シテ症ヲ畧シ論アレハ方ナシ脉ヲ擧レハ症ヲ畧シ尚モ法ヲ尋</ab>
+<ab xml:id="c034L06" type="column" n="L06">例ヲ照スニ非レハ深意ノ寓スル所知レ難シ我先生數十年來刻苦揣摩シテ</ab>
+<ab xml:id="c034L07" type="column" n="L07">牛毛ヲ析キ蠶絲ヲ披キ初學ノ爲ニ之ヲ辨明シ治療ノ一活用ヲ示シ攻證詳</ab>
+<ab xml:id="c034L08" type="column" n="L08">密マタ餘蘊ナシ長沙ノ道ヲ探討セント欲セハ此書撿查セサルヘカラス</ab>
+<ab xml:id="c034L09" type="column" n="L09">金匱雕題　三卷</ab>
+<ab xml:id="c034L10" type="column" n="L10">此書斷爛ナルヿ人ノ知ル所也先生能例ヲ照シ義ヲ尋テ疑難ノ章ヲ辨シ</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">挿入ノ文ヲ正シ一々攷證ヲ擧テ注解ヲ加ヘ疑惑ノ患ナカラシム信ニ啓益ノ書也</ab>
+<ab xml:id="c035R02" type="column" n="R02">温疫論訂正　二卷</ab>
+<ab xml:id="c035R03" type="column" n="R03">疫論ハ呉氏未定ノ草本也故ニ叙症錯亂シ文義不亮ノ所多シ逐條刪定シ</ab>
+<ab xml:id="c035R04" type="column" n="R04">テ治疫ノ法則ヲ示ス可<hi rend="small">㆑</hi>謂呉氏ノ忠臣也</ab>
+<ab xml:id="c035R05" type="column" n="R05">醫殻　二卷</ab>
+<ab xml:id="c035R06" type="column" n="R06">此書病名ノ字義ヨリ古來アラサル疾病ノ療治ヲ精究シ臨症措劑ノ法則ヲ</ab>
+<ab xml:id="c035R07" type="column" n="R07">擧篇末ニ唐宋諸医ヲ評隲ス青囊家肘後ニ置ベシ</ab>
+<ab xml:id="c035R08" type="column" n="R08">脚氣鉤要　二卷</ab>
+<ab xml:id="c035R09" type="column" n="R09">此書ハ脚氣ノ原因ヲ發明シ呼吸動氣小便ノ三候ニテ生死ヲ知リ安危ヲ</ab>
+<ab xml:id="c035R10" type="column" n="R10">判ス脚氣ノ蘊ヲ開ク篇末ニ藥品ヲ明辨セリ真ニ脚氣家ノ普濟慈航ト云ベシ</ab>
+<ab xml:id="c035L01" type="column" n="L01">癖疾新編　二卷</ab>
+<ab xml:id="c035L02" type="column" n="L02">是病ハ神情ノ病ニシテ單疾ハ勿論諸病ニ夾雜シテ種々ノ証候ヲ顯セリ世</ab>
+<ab xml:id="c035L03" type="column" n="L03">上槩シテ癇症ト云フ其實ハ素問ニ所謂氣疾後世所謂氣癖心風ノ類其</ab>
+<ab xml:id="c035L04" type="column" n="L04">源ヲ討スルニ心神虚怯ヨリ發スルアリ心氣不寧ヨリ發スルアリ肝氣鬱結</ab>
+<ab xml:id="c035L05" type="column" n="L05">ト亢崇トニ因ルアリ又膽氣ノ虚實ニ係ルアリ皆情慾世務志願不遂ヨリ發セリ</ab>
+<ab xml:id="c035L06" type="column" n="L06">昇平一種ノ驕疾ナリ故其施治ノ法モ藥力針灸ノミナラス移情轉氣ノ術モ并セ</ab>
+<ab xml:id="c035L07" type="column" n="L07">行ヘシ今先生一々證ヲ審ニシ方ヲ擧テ治療ノ方策ヲ記ス</ab>
+<ab xml:id="c035L08" type="column" n="L08">醫事啓源　一卷</ab>
+<ab xml:id="c035L09" type="column" n="L09">蕃醫ノ自ラ創闢ト夸詡スル所ノ術モ實ハ漢土ノ糟粕ニテ假令ハ</ab>
+<ab xml:id="c035L10" type="column" n="L10">内景窮理ノ事モ素靈ニ詳ナリ導尿器ハ千金方ニ載リ班螫</ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01">發<hi rend="small">㆑</hi>泡水蛭吮<hi rend="small">㆑</hi>血皆晉唐ノ世既ニ其功能ヲ説キ載籍ニ歴然タリ洋</ab>
+<ab xml:id="c036R02" type="column" n="R02">人萬國ニ航海シ奇術異能ヲ采用ルヿ知ベシ先生一々其出典ヲ攷</ab>
+<ab xml:id="c036R03" type="column" n="R03">證シテ蒙學ヲ覺悟セシム</ab>
+<ab xml:id="c036R04" type="column" n="R04">醫案類編　八卷</ab>
+<ab xml:id="c036R05" type="column" n="R05">是書ハ古今名醫ノ医案ヲ摘粹シ中風傷寒ヨリ雜病ニ至ル迄治</ab>
+<ab xml:id="c036R06" type="column" n="R06">療ノ優劣文章ノ巧拙ヲ評論シ初學医案ヲ學フ楷梯トセリ</ab>
+<ab xml:id="c036R07" type="column" n="R07">夫案文ノ體裁モ不<hi rend="small">㆑</hi>一有<hi rend="small">㆓</hi>紀事之體<hi rend="small">㆒</hi>有<hi rend="small">㆓</hi>引證之體<hi rend="small">㆒</hi>有<hi rend="small">㆓</hi>議論之體<hi rend="small">㆒</hi>有<hi rend="small">㆓</hi>問答</ab>
+<ab xml:id="c036R08" type="column" n="R08">之體<hi rend="small">㆒</hi>熟字用語モ亦然リ苟モ其法ヲ得サレハ作ルヿアタワス紀曉嵐云フ</ab>
+<ab xml:id="c036R09" type="column" n="R09">方技之書不<hi rend="small">㆑</hi>能<hi rend="small">㆔</hi>責以<hi rend="small">㆓</hi>文章之事<hi rend="small">㆒</hi>不<hi rend="small">㆑</hi>論可矣トイヘ𪜈摸<hi rend="small">㆓</hi>冩事實<hi rend="small">㆒</hi>通<hi rend="small">㆓</hi></ab>
+<ab xml:id="c036R10" type="column" n="R10">達情意<hi rend="small">㆒</hi>ハ實ニ莫<hi rend="small">㆑</hi>如<hi rend="small">㆓</hi>文辭<hi rend="small">㆒</hi>是先生斯文ニ繾綣スル所以ナリ</ab>
+<ab xml:id="c036L01" type="column" n="L01">藥能考　四卷</ab>
+<ab xml:id="c036L02" type="column" n="L02">此書ハ王父岨雲先生ノ著ニシテ藥種ノ功能ヲ一々攷覈シ徴ヲ長沙孫王及宋元</ab>
+<ab xml:id="c036L03" type="column" n="L03">明清ノ医ニ取リ頗ル精核ナリ初メ國字ナリシヲ今先生漢文ニ譯シ增補詮次セリ</ab>
+<ab xml:id="c036L04" type="column" n="L04">藥籠中ノ秘笈ト為スベシ</ab>
+<ab xml:id="c036L05" type="column" n="L05">暴瀉方論　一卷</ab>
+<ab xml:id="c036L06" type="column" n="L06">醫事問答　一卷</ab>
+<ab xml:id="c036L07" type="column" n="L07">種痘問答　一卷</ab>
+<ab xml:id="c036L08" type="column" n="L08">以上數部既脱稿者將<hi rend="small">㆔</hi>逐次上<hi rend="small">㆓</hi>諸梓<hi rend="small">㆒</hi>仍録<hi rend="small">㆓</hi>其目<hi rend="small">㆒</hi></ab>
+<ab xml:id="c036L09" type="column" n="L09">了菴文抄　三卷</ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">了菴詩抄　二卷</ab>
+<ab xml:id="c037R02" type="column" n="R02">杏林餘興　本朝名医部　一册</ab>
+<ab xml:id="c037R03" type="column" n="R03">續杏林餘興　漢土名医部　一册</ab>
+<ab xml:id="c037R04" type="column" n="R04">鍼灸指掌　一册</ab>
+<ab xml:id="c037R05" type="column" n="R05">宋仁宗銅人ヲ鑄テ三百六十五穴ト定メ針灸表準トス後世漫漶ス元ノ</ab>
+<ab xml:id="c037R06" type="column" n="R06">滑氏脩補ス然レ𪜈精<unclear>竅</unclear>ヲ欠ク因テ素靈千金外臺甲乙医心等ノ書ニ徴</ab>
+<ab xml:id="c037R07" type="column" n="R07">シテ分寸ヲ定メ俞穴ヲ正ス濟救ニ心アル人國字ナルヲ以忽諸スルナカレ</ab>
+<ab xml:id="c037R08" type="column" n="R08">受業</ab>
+<ab xml:id="c037R09" type="column" n="R09">重田祐</ab>
+<ab xml:id="c037R10" type="column" n="R10">諸橋仁</ab>
+<ab xml:id="c037R11" type="column" n="R11">謹誌</ab>
+<ab xml:id="c037R12" type="column" n="R12">元治元年歳次甲子蒲月發兌</ab>
+<ab xml:id="c037L01" type="column" n="L01">三都</ab>
+<ab xml:id="c037L02" type="column" n="L02">發行</ab>
+<ab xml:id="c037L03" type="column" n="L03">書林</ab>
+<ab xml:id="c037L04" type="column" n="L04">京都三条通升屋町　出雲寺文治郎</ab>
+<ab xml:id="c037L05" type="column" n="L05">大坂心齋橋北久太郎町　河内屋喜兵衛</ab>
+<ab xml:id="c037L06" type="column" n="L06">同博勞町　河内屋茂兵衛</ab>
+<ab xml:id="c037L07" type="column" n="L07">同安堂寺町　秋田屋太右衛門</ab>
+<ab xml:id="c037L08" type="column" n="L08">同南一丁目　敦賀屋九兵衛</ab>
+<ab xml:id="c037L09" type="column" n="L09">江戸芝神明前　岡田屋嘉七</ab>
+<ab xml:id="c037L10" type="column" n="L10">同浅草茅町二丁目　須原屋伊八</ab>
+<ab xml:id="c037L11" type="column" n="L11">同日本橋通二丁目　山城屋佐兵衛</ab>
+<ab xml:id="c037L12" type="column" n="L12">同通一丁目　須原屋茂兵衛</ab>
+<ab xml:id="c037L13" type="column" n="L13">同通二丁目　須原屋新兵衛</ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055276/canvas/37"/></div></body></text></TEI>
