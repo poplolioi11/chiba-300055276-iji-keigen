@@ -1,0 +1,52 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25427234",
+  "concept_doi": "10.5281/zenodo.25426922",
+  "base_archive_sha256": "bcec93fada30157ae1c704b8e64e12f5ed0eac9293f92a73d82e641842699c2d",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 15,
+      "unit": "015L08",
+      "start": 38,
+      "end": 39,
+      "before": "脈",
+      "after": "脉",
+      "decision": "採用",
+      "reason": "血下見月旁和永形。",
+      "source_image_sha256": "f8d2ab758a442389eb1796d7b6d2bca271a49e2a2bd72e175ae872becae1cf11",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055276/v4/CBUL/CBUL-10894/CBUL-10894-00014.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        956,
+        810,
+        1134,
+        3086
+      ],
+      "bbox_image_sha256": "f8d2ab758a442389eb1796d7b6d2bca271a49e2a2bd72e175ae872becae1cf11"
+    },
+    {
+      "id": "C002",
+      "frame": 7,
+      "unit": "007R05",
+      "start": 34,
+      "end": 35,
+      "before": "脈",
+      "after": "脉",
+      "decision": "採用",
+      "reason": "少下月旁右永可見。",
+      "source_image_sha256": "c9e5498bcf4d0bb35e11d38b0917ab0cc4a4637336de6c238dada3d95ed3e6b4",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055276/v4/CBUL/CBUL-10894/CBUL-10894-00006.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3432,
+        834,
+        3628,
+        3096
+      ],
+      "bbox_image_sha256": "c9e5498bcf4d0bb35e11d38b0917ab0cc4a4637336de6c238dada3d95ed3e6b4"
+    }
+  ]
+}
